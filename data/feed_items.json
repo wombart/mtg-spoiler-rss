@@ -1,5 +1,23 @@
 [
   {
+    "id": "c338d2eb-269f-4e73-87b0-b3cb87507921",
+    "oracle_id": "cb5ca670-a50e-4c73-879a-8dc0aa2cbd9f",
+    "name": "Double-Faced Substitute Card",
+    "set": "stla",
+    "set_name": "Avatar: The Last Airbender Substitute Cards",
+    "mana_cost": "",
+    "type_line": "Card",
+    "oracle_text": "(You can use this card to represent a double-faced card.)",
+    "rarity": "common",
+    "released_at": "2025-11-21",
+    "discovered_at": "2026-11-30T03:15:17.058237+00:00",
+    "scryfall_uri": "https://scryfall.com/card/stla/1/double-faced-substitute-card?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/c/3/c338d2eb-269f-4e73-87b0-b3cb87507921.jpg?1795984210",
+      "small": "https://cards.scryfall.io/small/front/c/3/c338d2eb-269f-4e73-87b0-b3cb87507921.jpg?1795984210"
+    }
+  },
+  {
     "id": "5cc4a798-de44-4760-8270-d1e73c10d536",
     "oracle_id": "280d7480-88d6-4783-a6d2-ba45ee8b03b6",
     "name": "Sharp Eraser",
@@ -9980,24 +9998,6 @@
     "image_uris": {
       "normal": "https://cards.scryfall.io/normal/front/4/0/40a91407-3463-4a72-9a5d-497a877e7125.jpg?1793187385",
       "small": "https://cards.scryfall.io/small/front/4/0/40a91407-3463-4a72-9a5d-497a877e7125.jpg?1793187385"
-    }
-  },
-  {
-    "id": "426bd73c-67d2-4f9a-8fd9-214ccacb1d7d",
-    "oracle_id": "274b999f-f193-48fd-9a4a-0fdaf535e6c3",
-    "name": "Bruvac the Grandiloquent",
-    "set": "sds",
-    "set_name": "Stardates",
-    "mana_cost": "{2}{U}",
-    "type_line": "Legendary Creature — Human Advisor",
-    "oracle_text": "If an opponent would mill one or more cards, they mill twice that many cards instead. (To mill a card, a player puts the top card of their library into their graveyard.)",
-    "rarity": "mythic",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T17:28:29.821356+00:00",
-    "scryfall_uri": "https://scryfall.com/card/sds/8/bruvac-the-grandiloquent?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/4/2/426bd73c-67d2-4f9a-8fd9-214ccacb1d7d.jpg?1793187341",
-      "small": "https://cards.scryfall.io/small/front/4/2/426bd73c-67d2-4f9a-8fd9-214ccacb1d7d.jpg?1793187341"
     }
   }
 ]
