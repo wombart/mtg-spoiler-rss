@@ -1,5 +1,23 @@
 [
   {
+    "id": "012c7eda-59d5-4ba7-9e03-09e6af4fb7cf",
+    "oracle_id": "8cbf0173-2349-4205-b720-378643c347a4",
+    "name": "Idolized",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{1}{W}",
+    "type_line": "Enchantment — Aura",
+    "oracle_text": "Enchant creature\nEnchanted creature has \"Whenever this creature attacks alone, it gets +X/+X until end of turn, where X is the number of nonland permanents you control.\"",
+    "rarity": "rare",
+    "released_at": "2026-10-12",
+    "discovered_at": "2026-12-01T06:36:45.223032+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/7193/idolized?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/0/1/012c7eda-59d5-4ba7-9e03-09e6af4fb7cf.jpg?1796034489",
+      "small": "https://cards.scryfall.io/small/front/0/1/012c7eda-59d5-4ba7-9e03-09e6af4fb7cf.jpg?1796034489"
+    }
+  },
+  {
     "id": "c338d2eb-269f-4e73-87b0-b3cb87507921",
     "oracle_id": "cb5ca670-a50e-4c73-879a-8dc0aa2cbd9f",
     "name": "Double-Faced Substitute Card",
@@ -9980,24 +9998,6 @@
     "image_uris": {
       "normal": "https://cards.scryfall.io/normal/front/3/e/3e2c6447-e599-4b89-8a34-e46aa306a3f7.jpg?1793187495",
       "small": "https://cards.scryfall.io/small/front/3/e/3e2c6447-e599-4b89-8a34-e46aa306a3f7.jpg?1793187495"
-    }
-  },
-  {
-    "id": "40a91407-3463-4a72-9a5d-497a877e7125",
-    "oracle_id": "51780f71-bf60-4208-94ea-76fa84790fb6",
-    "name": "Drivnod, Carnage Dominus",
-    "set": "sds",
-    "set_name": "Stardates",
-    "mana_cost": "{3}{B}{B}",
-    "type_line": "Legendary Creature — Phyrexian Horror",
-    "oracle_text": "If a creature dying causes a triggered ability of a permanent you control to trigger, that ability triggers an additional time.\n{B/P}{B/P}, Exile three creature cards from your graveyard: Put an indestructible counter on Drivnod. ({B/P} can be paid with either {B} or 2 life.)",
-    "rarity": "mythic",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T17:28:29.821356+00:00",
-    "scryfall_uri": "https://scryfall.com/card/sds/10/drivnod-carnage-dominus?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/4/0/40a91407-3463-4a72-9a5d-497a877e7125.jpg?1793187385",
-      "small": "https://cards.scryfall.io/small/front/4/0/40a91407-3463-4a72-9a5d-497a877e7125.jpg?1793187385"
     }
   }
 ]
