@@ -1,5 +1,23 @@
 [
   {
+    "id": "920f2fd1-0abb-452d-9281-fdfb878cddfe",
+    "oracle_id": "0c23fefe-9891-4dd8-9bb1-eebdb3274e31",
+    "name": "Bloom Tender",
+    "set": "pf27",
+    "set_name": "MagicFest 2027",
+    "mana_cost": "{1}{G}",
+    "type_line": "Creature — Elf Druid",
+    "oracle_text": "Vivid — {T}: For each color among permanents you control, add one mana of that color.",
+    "rarity": "mythic",
+    "released_at": "2027-05-14",
+    "discovered_at": "2026-12-04T06:49:59.367712+00:00",
+    "scryfall_uri": "https://scryfall.com/card/pf27/2/ja/%E8%8A%B1%E3%82%92%E6%89%8B%E5%85%A5%E3%82%8C%E3%81%99%E3%82%8B%E8%80%85-(bloom-tender)?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/9/2/920f2fd1-0abb-452d-9281-fdfb878cddfe.jpg?1796326857",
+      "small": "https://cards.scryfall.io/small/front/9/2/920f2fd1-0abb-452d-9281-fdfb878cddfe.jpg?1796326857"
+    }
+  },
+  {
     "id": "012c7eda-59d5-4ba7-9e03-09e6af4fb7cf",
     "oracle_id": "8cbf0173-2349-4205-b720-378643c347a4",
     "name": "Idolized",
@@ -9980,24 +9998,6 @@
     "image_uris": {
       "normal": "https://cards.scryfall.io/normal/front/3/d/3d33ac2a-73a9-4804-bf9f-c8cf4eea1c76.jpg?1793187997",
       "small": "https://cards.scryfall.io/small/front/3/d/3d33ac2a-73a9-4804-bf9f-c8cf4eea1c76.jpg?1793187997"
-    }
-  },
-  {
-    "id": "3e2c6447-e599-4b89-8a34-e46aa306a3f7",
-    "oracle_id": "8c45bf9d-a017-43bf-9e32-67810a8a217b",
-    "name": "Talon Gates of Madara",
-    "set": "sds",
-    "set_name": "Stardates",
-    "mana_cost": "",
-    "type_line": "Land — Gate",
-    "oracle_text": "When this land enters, up to one target creature phases out.\n{T}: Add {C}.\n{1}, {T}: Add one mana of any color.\n{4}: Put this card from your hand onto the battlefield.",
-    "rarity": "mythic",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T17:28:29.821356+00:00",
-    "scryfall_uri": "https://scryfall.com/card/sds/28/talon-gates-of-madara?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/3/e/3e2c6447-e599-4b89-8a34-e46aa306a3f7.jpg?1793187495",
-      "small": "https://cards.scryfall.io/small/front/3/e/3e2c6447-e599-4b89-8a34-e46aa306a3f7.jpg?1793187495"
     }
   }
 ]

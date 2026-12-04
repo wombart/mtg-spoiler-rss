@@ -5,9 +5,24 @@
     <link>https://scryfall.com</link>
     <description>Automatisch generierter RSS Feed für neu gespoilerte und veröffentlichte Magic: The Gathering Karten via Scryfall.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:36:45 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:49:59 +0000</lastBuildDate>
     <ttl>120</ttl>
     <atom:link rel="self" type="application/rss+xml" href="https://wombart.github.io/mtg-spoiler-rss/feed.xml" />
+    <item>
+      <title>Bloom Tender [MagicFest 2027]</title>
+      <link>https://scryfall.com/card/pf27/2/ja/%E8%8A%B1%E3%82%92%E6%89%8B%E5%85%A5%E3%82%8C%E3%81%99%E3%82%8B%E8%80%85-(bloom-tender)?utm_source=api</link>
+      <guid isPermaLink="false">0c23fefe-9891-4dd8-9bb1-eebdb3274e31:pf27</guid>
+      <pubDate>Fri, 04 Dec 2026 06:49:59 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/9/2/920f2fd1-0abb-452d-9281-fdfb878cddfe.jpg?1796326857" alt="Bloom Tender" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Bloom Tender&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {1}{G}&lt;/p&gt;
+&lt;p&gt;Typ: Creature — Elf Druid&lt;/p&gt;
+&lt;p&gt;Seltenheit: Mythic&lt;/p&gt;
+&lt;p&gt;Set: MagicFest 2027&lt;/p&gt;
+&lt;p&gt;Vivid — {T}: For each color among permanents you control, add one mana of that color.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/pf27/2/ja/%E8%8A%B1%E3%82%92%E6%89%8B%E5%85%A5%E3%82%8C%E3%81%99%E3%82%8B%E8%80%85-(bloom-tender)?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/9/2/920f2fd1-0abb-452d-9281-fdfb878cddfe.jpg?1796326857" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Idolized [Secret Lair Drop]</title>
       <link>https://scryfall.com/card/sld/7193/idolized?utm_source=api</link>
@@ -7289,20 +7304,6 @@
 &lt;p&gt;Strange new worlds — All creatures get -X/-X until end of turn, where X is the number of differently named lands you control. If X is 6 or more, create two 2/1 red Klingon Warrior creature tokens with haste.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://scryfall.com/card/trk/103/the-destruction-of-praxis?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://cards.scryfall.io/normal/front/3/d/3d33ac2a-73a9-4804-bf9f-c8cf4eea1c76.jpg?1793187997" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Talon Gates of Madara [Stardates]</title>
-      <link>https://scryfall.com/card/sds/28/talon-gates-of-madara?utm_source=api</link>
-      <guid isPermaLink="false">8c45bf9d-a017-43bf-9e32-67810a8a217b:sds</guid>
-      <pubDate>Wed, 28 Oct 2026 17:28:29 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/3/e/3e2c6447-e599-4b89-8a34-e46aa306a3f7.jpg?1793187495" alt="Talon Gates of Madara" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Talon Gates of Madara&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Typ: Land — Gate&lt;/p&gt;
-&lt;p&gt;Seltenheit: Mythic&lt;/p&gt;
-&lt;p&gt;Set: Stardates&lt;/p&gt;
-&lt;p&gt;When this land enters, up to one target creature phases out.&lt;br/&gt;{T}: Add {C}.&lt;br/&gt;{1}, {T}: Add one mana of any color.&lt;br/&gt;{4}: Put this card from your hand onto the battlefield.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/sds/28/talon-gates-of-madara?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/3/e/3e2c6447-e599-4b89-8a34-e46aa306a3f7.jpg?1793187495" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
