@@ -1,5 +1,23 @@
 [
   {
+    "id": "735e5edb-5723-4863-aaad-42f0583a08fa",
+    "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
+    "name": "Sol Ring",
+    "set": "slp",
+    "set_name": "Secret Lair Promo",
+    "mana_cost": "{1}",
+    "type_line": "Artifact",
+    "oracle_text": "{T}: Add {C}{C}.",
+    "rarity": "rare",
+    "released_at": "2026-12-04",
+    "discovered_at": "2026-12-05T20:09:15.659639+00:00",
+    "scryfall_uri": "https://scryfall.com/card/slp/59/sol-ring?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/7/3/735e5edb-5723-4863-aaad-42f0583a08fa.jpg?1796479543",
+      "small": "https://cards.scryfall.io/small/front/7/3/735e5edb-5723-4863-aaad-42f0583a08fa.jpg?1796479543"
+    }
+  },
+  {
     "id": "cfe1bf8d-3fa3-4f51-b937-ff1e2a8551af",
     "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
     "name": "Sol Ring",
@@ -9980,24 +9998,6 @@
     "image_uris": {
       "normal": "https://cards.scryfall.io/normal/front/3/6/362e20d5-5e7f-4367-86d0-ac5fc556682d.jpg?1793187303",
       "small": "https://cards.scryfall.io/small/front/3/6/362e20d5-5e7f-4367-86d0-ac5fc556682d.jpg?1793187303"
-    }
-  },
-  {
-    "id": "3a0d33cd-f81c-4950-81ed-9536061eca8a",
-    "oracle_id": "f9f70fb6-953e-40e8-a15d-ea3ee62d09e3",
-    "name": "Boarding Action",
-    "set": "trk",
-    "set_name": "Star Trek",
-    "mana_cost": "{1}{R}",
-    "type_line": "Sorcery",
-    "oracle_text": "Create a 2/1 red Klingon Warrior creature token with haste.\nBeam me up {2}{R} (You may cast this card from your graveyard for {2}{R} if you also return a creature you control to its owner's hand. Then exile this spell.)",
-    "rarity": "common",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T17:28:29.821356+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trk/139/boarding-action?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/3/a/3a0d33cd-f81c-4950-81ed-9536061eca8a.jpg?1793191022",
-      "small": "https://cards.scryfall.io/small/front/3/a/3a0d33cd-f81c-4950-81ed-9536061eca8a.jpg?1793191022"
     }
   }
 ]

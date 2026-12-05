@@ -5,9 +5,24 @@
     <link>https://scryfall.com</link>
     <description>Automatisch generierter RSS Feed für neu gespoilerte und veröffentlichte Magic: The Gathering Karten via Scryfall.</description>
     <language>de-DE</language>
-    <lastBuildDate>Sat, 05 Dec 2026 00:47:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:09:15 +0000</lastBuildDate>
     <ttl>120</ttl>
     <atom:link rel="self" type="application/rss+xml" href="https://wombart.github.io/mtg-spoiler-rss/feed.xml" />
+    <item>
+      <title>Sol Ring [Secret Lair Promo]</title>
+      <link>https://scryfall.com/card/slp/59/sol-ring?utm_source=api</link>
+      <guid isPermaLink="false">6ad8011d-3471-4369-9d68-b264cc027487:slp</guid>
+      <pubDate>Sat, 05 Dec 2026 20:09:15 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/7/3/735e5edb-5723-4863-aaad-42f0583a08fa.jpg?1796479543" alt="Sol Ring" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Sol Ring&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {1}&lt;/p&gt;
+&lt;p&gt;Typ: Artifact&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Promo&lt;/p&gt;
+&lt;p&gt;{T}: Add {C}{C}.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/slp/59/sol-ring?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/7/3/735e5edb-5723-4863-aaad-42f0583a08fa.jpg?1796479543" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Sol Ring [Wizards Play Network 2026]</title>
       <link>https://scryfall.com/card/pw26/25/sol-ring?utm_source=api</link>
@@ -7289,21 +7304,6 @@
 &lt;p&gt;You may sacrifice a nontoken white creature rather than pay this spell&amp;#x27;s mana cost.&lt;br/&gt;Until end of turn, your life total can&amp;#x27;t change, and permanents you control gain hexproof and indestructible.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://scryfall.com/card/sds/2/flare-of-fortitude?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://cards.scryfall.io/normal/front/3/6/362e20d5-5e7f-4367-86d0-ac5fc556682d.jpg?1793187303" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Boarding Action [Star Trek]</title>
-      <link>https://scryfall.com/card/trk/139/boarding-action?utm_source=api</link>
-      <guid isPermaLink="false">f9f70fb6-953e-40e8-a15d-ea3ee62d09e3:trk</guid>
-      <pubDate>Wed, 28 Oct 2026 17:28:29 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/3/a/3a0d33cd-f81c-4950-81ed-9536061eca8a.jpg?1793191022" alt="Boarding Action" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Boarding Action&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {1}{R}&lt;/p&gt;
-&lt;p&gt;Typ: Sorcery&lt;/p&gt;
-&lt;p&gt;Seltenheit: Common&lt;/p&gt;
-&lt;p&gt;Set: Star Trek&lt;/p&gt;
-&lt;p&gt;Create a 2/1 red Klingon Warrior creature token with haste.&lt;br/&gt;Beam me up {2}{R} (You may cast this card from your graveyard for {2}{R} if you also return a creature you control to its owner&amp;#x27;s hand. Then exile this spell.)&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trk/139/boarding-action?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/3/a/3a0d33cd-f81c-4950-81ed-9536061eca8a.jpg?1793191022" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
