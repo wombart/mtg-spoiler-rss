@@ -5,9 +5,53 @@
     <link>https://scryfall.com</link>
     <description>Automatisch generierter RSS Feed für neu gespoilerte und veröffentlichte Magic: The Gathering Karten via Scryfall.</description>
     <language>de-DE</language>
-    <lastBuildDate>Sat, 05 Dec 2026 20:09:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:56:50 +0000</lastBuildDate>
     <ttl>120</ttl>
     <atom:link rel="self" type="application/rss+xml" href="https://wombart.github.io/mtg-spoiler-rss/feed.xml" />
+    <item>
+      <title>Hazezon, Shaper of Sand [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/7211/hazezon-shaper-of-sand?utm_source=api</link>
+      <guid isPermaLink="false">66b16cb3-c2b1-447c-a4b0-a67326c99f20:sld</guid>
+      <pubDate>Tue, 08 Dec 2026 17:56:50 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/4/1/410f50dd-9857-4078-8bf6-38a191a99949.jpg?1796700845" alt="Hazezon, Shaper of Sand" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Hazezon, Shaper of Sand&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {R}{G}{W}&lt;/p&gt;
+&lt;p&gt;Typ: Legendary Creature — Human Warrior&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;Desertwalk (This creature can&amp;#x27;t be blocked as long as defending player controls a Desert.)&lt;br/&gt;You may play Desert lands from your graveyard.&lt;br/&gt;Whenever a Desert you control enters, create two 1/1 red, green, and white Sand Warrior creature tokens.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/7211/hazezon-shaper-of-sand?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/4/1/410f50dd-9857-4078-8bf6-38a191a99949.jpg?1796700845" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Persist [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/7210/persist?utm_source=api</link>
+      <guid isPermaLink="false">367d4cf2-270f-4236-af10-7d5e8ea8c9fe:sld</guid>
+      <pubDate>Tue, 08 Dec 2026 17:56:50 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/5/1/51b93788-58fb-464b-b6f3-a08d99a7b7d3.jpg?1796700952" alt="Persist" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Persist&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {1}{B}&lt;/p&gt;
+&lt;p&gt;Typ: Sorcery&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;Return target nonlegendary creature card from your graveyard to the battlefield with a -1/-1 counter on it.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/7210/persist?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/5/1/51b93788-58fb-464b-b6f3-a08d99a7b7d3.jpg?1796700952" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Endless Sands [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/7213/endless-sands?utm_source=api</link>
+      <guid isPermaLink="false">c4033d97-769f-4811-8b11-f85b8817b7a2:sld</guid>
+      <pubDate>Tue, 08 Dec 2026 17:56:50 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/9/8/98c6c15b-6267-4c5b-a61d-50a49b4cb906.jpg?1796701010" alt="Endless Sands" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Endless Sands&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Typ: Land — Desert&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;{T}: Add {C}.&lt;br/&gt;{2}, {T}: Exile target creature you control.&lt;br/&gt;{4}, {T}, Sacrifice this land: Return each creature card exiled with this land to the battlefield under its owner&amp;#x27;s control.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/7213/endless-sands?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/9/8/98c6c15b-6267-4c5b-a61d-50a49b4cb906.jpg?1796701010" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Sol Ring [Secret Lair Promo]</title>
       <link>https://scryfall.com/card/slp/59/sol-ring?utm_source=api</link>
@@ -7259,51 +7303,6 @@
 &lt;p&gt;Strange new worlds - {6}: This creature gets +2/+2 until end of turn. This ability costs {X} less to activate, where X is the number of differently named lands you control. Activate only once each turn.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://scryfall.com/card/trk/184/astute-terraformer?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://cards.scryfall.io/normal/front/2/e/2ef7c30c-3ee6-413d-bd24-476322f36cb8.jpg?1793190989" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Gwyndala, the Progeny [Star Trek]</title>
-      <link>https://scryfall.com/card/trk/450/gwyndala-the-progeny?utm_source=api</link>
-      <guid isPermaLink="false">852c38fe-8bfa-420b-b961-7b91af9b38d1:trk</guid>
-      <pubDate>Wed, 28 Oct 2026 17:28:29 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/2/f/2f1e927f-dd27-4af3-8941-64ce80e16e36.jpg?1793188109" alt="Gwyndala, the Progeny" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Gwyndala, the Progeny&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {1}{U}&lt;/p&gt;
-&lt;p&gt;Typ: Legendary Creature — Vau-N-Akat Advisor&lt;/p&gt;
-&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
-&lt;p&gt;Set: Star Trek&lt;/p&gt;
-&lt;p&gt;When Gwyndala enters, create a colorless Equipment artifact token named Neuroflux Heirloom with &amp;quot;Equipped creature gets +1/+1&amp;quot; and equip {2}. Attach it to Gwyndala.&lt;br/&gt;{2}: Each Equipment token you control becomes a copy of target Equipment you control until end of turn.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trk/450/gwyndala-the-progeny?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/2/f/2f1e927f-dd27-4af3-8941-64ce80e16e36.jpg?1793188109" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Warp Speed [Star Trek]</title>
-      <link>https://scryfall.com/card/trk/521/warp-speed?utm_source=api</link>
-      <guid isPermaLink="false">5a824931-2b65-42b1-8653-d4313a6693d2:trk</guid>
-      <pubDate>Wed, 28 Oct 2026 17:28:29 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/3/5/35ccfa21-00da-497b-8e76-631ec4489e72.jpg?1793188074" alt="Warp Speed" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Warp Speed&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {2}{G}&lt;/p&gt;
-&lt;p&gt;Typ: Enchantment&lt;/p&gt;
-&lt;p&gt;Seltenheit: Uncommon&lt;/p&gt;
-&lt;p&gt;Set: Star Trek&lt;/p&gt;
-&lt;p&gt;Lands you control enter untapped.&lt;br/&gt;When this enchantment enters, search your library for a basic land card or Planet card, reveal it, put it into your hand, then shuffle.&lt;br/&gt;Strange new worlds — {7}{U}{U}, Sacrifice this enchantment: Draw two cards. This ability costs {X} less to activate, where X is the number of differently named lands you control.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trk/521/warp-speed?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/3/5/35ccfa21-00da-497b-8e76-631ec4489e72.jpg?1793188074" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Flare of Fortitude [Stardates]</title>
-      <link>https://scryfall.com/card/sds/2/flare-of-fortitude?utm_source=api</link>
-      <guid isPermaLink="false">4ff07b7c-e97a-4b57-bcf1-2f22c37a8bd6:sds</guid>
-      <pubDate>Wed, 28 Oct 2026 17:28:29 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/3/6/362e20d5-5e7f-4367-86d0-ac5fc556682d.jpg?1793187303" alt="Flare of Fortitude" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Flare of Fortitude&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {2}{W}{W}&lt;/p&gt;
-&lt;p&gt;Typ: Instant&lt;/p&gt;
-&lt;p&gt;Seltenheit: Mythic&lt;/p&gt;
-&lt;p&gt;Set: Stardates&lt;/p&gt;
-&lt;p&gt;You may sacrifice a nontoken white creature rather than pay this spell&amp;#x27;s mana cost.&lt;br/&gt;Until end of turn, your life total can&amp;#x27;t change, and permanents you control gain hexproof and indestructible.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/sds/2/flare-of-fortitude?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/3/6/362e20d5-5e7f-4367-86d0-ac5fc556682d.jpg?1793187303" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

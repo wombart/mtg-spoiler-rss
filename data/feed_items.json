@@ -1,5 +1,59 @@
 [
   {
+    "id": "410f50dd-9857-4078-8bf6-38a191a99949",
+    "oracle_id": "66b16cb3-c2b1-447c-a4b0-a67326c99f20",
+    "name": "Hazezon, Shaper of Sand",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{R}{G}{W}",
+    "type_line": "Legendary Creature — Human Warrior",
+    "oracle_text": "Desertwalk (This creature can't be blocked as long as defending player controls a Desert.)\nYou may play Desert lands from your graveyard.\nWhenever a Desert you control enters, create two 1/1 red, green, and white Sand Warrior creature tokens.",
+    "rarity": "rare",
+    "released_at": "2026-11-30",
+    "discovered_at": "2026-12-08T17:56:50.671786+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/7211/hazezon-shaper-of-sand?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/4/1/410f50dd-9857-4078-8bf6-38a191a99949.jpg?1796700845",
+      "small": "https://cards.scryfall.io/small/front/4/1/410f50dd-9857-4078-8bf6-38a191a99949.jpg?1796700845"
+    }
+  },
+  {
+    "id": "51b93788-58fb-464b-b6f3-a08d99a7b7d3",
+    "oracle_id": "367d4cf2-270f-4236-af10-7d5e8ea8c9fe",
+    "name": "Persist",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{1}{B}",
+    "type_line": "Sorcery",
+    "oracle_text": "Return target nonlegendary creature card from your graveyard to the battlefield with a -1/-1 counter on it.",
+    "rarity": "rare",
+    "released_at": "2026-11-30",
+    "discovered_at": "2026-12-08T17:56:50.671786+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/7210/persist?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/5/1/51b93788-58fb-464b-b6f3-a08d99a7b7d3.jpg?1796700952",
+      "small": "https://cards.scryfall.io/small/front/5/1/51b93788-58fb-464b-b6f3-a08d99a7b7d3.jpg?1796700952"
+    }
+  },
+  {
+    "id": "98c6c15b-6267-4c5b-a61d-50a49b4cb906",
+    "oracle_id": "c4033d97-769f-4811-8b11-f85b8817b7a2",
+    "name": "Endless Sands",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "",
+    "type_line": "Land — Desert",
+    "oracle_text": "{T}: Add {C}.\n{2}, {T}: Exile target creature you control.\n{4}, {T}, Sacrifice this land: Return each creature card exiled with this land to the battlefield under its owner's control.",
+    "rarity": "rare",
+    "released_at": "2026-11-30",
+    "discovered_at": "2026-12-08T17:56:50.671786+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/7213/endless-sands?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/9/8/98c6c15b-6267-4c5b-a61d-50a49b4cb906.jpg?1796701010",
+      "small": "https://cards.scryfall.io/small/front/9/8/98c6c15b-6267-4c5b-a61d-50a49b4cb906.jpg?1796701010"
+    }
+  },
+  {
     "id": "735e5edb-5723-4863-aaad-42f0583a08fa",
     "oracle_id": "6ad8011d-3471-4369-9d68-b264cc027487",
     "name": "Sol Ring",
@@ -9944,60 +9998,6 @@
     "image_uris": {
       "normal": "https://cards.scryfall.io/normal/front/2/e/2ef7c30c-3ee6-413d-bd24-476322f36cb8.jpg?1793190989",
       "small": "https://cards.scryfall.io/small/front/2/e/2ef7c30c-3ee6-413d-bd24-476322f36cb8.jpg?1793190989"
-    }
-  },
-  {
-    "id": "2f1e927f-dd27-4af3-8941-64ce80e16e36",
-    "oracle_id": "852c38fe-8bfa-420b-b961-7b91af9b38d1",
-    "name": "Gwyndala, the Progeny",
-    "set": "trk",
-    "set_name": "Star Trek",
-    "mana_cost": "{1}{U}",
-    "type_line": "Legendary Creature — Vau-N-Akat Advisor",
-    "oracle_text": "When Gwyndala enters, create a colorless Equipment artifact token named Neuroflux Heirloom with \"Equipped creature gets +1/+1\" and equip {2}. Attach it to Gwyndala.\n{2}: Each Equipment token you control becomes a copy of target Equipment you control until end of turn.",
-    "rarity": "rare",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T17:28:29.821356+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trk/450/gwyndala-the-progeny?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/2/f/2f1e927f-dd27-4af3-8941-64ce80e16e36.jpg?1793188109",
-      "small": "https://cards.scryfall.io/small/front/2/f/2f1e927f-dd27-4af3-8941-64ce80e16e36.jpg?1793188109"
-    }
-  },
-  {
-    "id": "35ccfa21-00da-497b-8e76-631ec4489e72",
-    "oracle_id": "5a824931-2b65-42b1-8653-d4313a6693d2",
-    "name": "Warp Speed",
-    "set": "trk",
-    "set_name": "Star Trek",
-    "mana_cost": "{2}{G}",
-    "type_line": "Enchantment",
-    "oracle_text": "Lands you control enter untapped.\nWhen this enchantment enters, search your library for a basic land card or Planet card, reveal it, put it into your hand, then shuffle.\nStrange new worlds — {7}{U}{U}, Sacrifice this enchantment: Draw two cards. This ability costs {X} less to activate, where X is the number of differently named lands you control.",
-    "rarity": "uncommon",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T17:28:29.821356+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trk/521/warp-speed?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/3/5/35ccfa21-00da-497b-8e76-631ec4489e72.jpg?1793188074",
-      "small": "https://cards.scryfall.io/small/front/3/5/35ccfa21-00da-497b-8e76-631ec4489e72.jpg?1793188074"
-    }
-  },
-  {
-    "id": "362e20d5-5e7f-4367-86d0-ac5fc556682d",
-    "oracle_id": "4ff07b7c-e97a-4b57-bcf1-2f22c37a8bd6",
-    "name": "Flare of Fortitude",
-    "set": "sds",
-    "set_name": "Stardates",
-    "mana_cost": "{2}{W}{W}",
-    "type_line": "Instant",
-    "oracle_text": "You may sacrifice a nontoken white creature rather than pay this spell's mana cost.\nUntil end of turn, your life total can't change, and permanents you control gain hexproof and indestructible.",
-    "rarity": "mythic",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T17:28:29.821356+00:00",
-    "scryfall_uri": "https://scryfall.com/card/sds/2/flare-of-fortitude?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/3/6/362e20d5-5e7f-4367-86d0-ac5fc556682d.jpg?1793187303",
-      "small": "https://cards.scryfall.io/small/front/3/6/362e20d5-5e7f-4367-86d0-ac5fc556682d.jpg?1793187303"
     }
   }
 ]
