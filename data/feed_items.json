@@ -1,5 +1,23 @@
 [
   {
+    "id": "afe5552e-6228-44c2-ae49-171e7f0ea957",
+    "oracle_id": "dba35ac5-7ad3-488a-a006-6b9a1d54eea5",
+    "name": "Loxodon Warhammer",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{3}",
+    "type_line": "Artifact — Equipment",
+    "oracle_text": "Equipped creature gets +3/+0 and has trample and lifelink.\nEquip {3}",
+    "rarity": "rare",
+    "released_at": "2027-04-02",
+    "discovered_at": "2026-12-11T17:53:27.039948+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/919/loxodon-warhammer?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/a/f/afe5552e-6228-44c2-ae49-171e7f0ea957.jpg?1796956479",
+      "small": "https://cards.scryfall.io/small/front/a/f/afe5552e-6228-44c2-ae49-171e7f0ea957.jpg?1796956479"
+    }
+  },
+  {
     "id": "410f50dd-9857-4078-8bf6-38a191a99949",
     "oracle_id": "66b16cb3-c2b1-447c-a4b0-a67326c99f20",
     "name": "Hazezon, Shaper of Sand",
@@ -9980,24 +9998,6 @@
     "image_uris": {
       "normal": "https://cards.scryfall.io/normal/front/2/d/2d9fb7e7-582d-41e7-be9e-98372505ea44.jpg?1793187986",
       "small": "https://cards.scryfall.io/small/front/2/d/2d9fb7e7-582d-41e7-be9e-98372505ea44.jpg?1793187986"
-    }
-  },
-  {
-    "id": "2ef7c30c-3ee6-413d-bd24-476322f36cb8",
-    "oracle_id": "c5a7a82e-3c13-4fa1-8bf5-bb85b2890f75",
-    "name": "Astute Terraformer",
-    "set": "trk",
-    "set_name": "Star Trek",
-    "mana_cost": "{1}{G}",
-    "type_line": "Creature — Vulcan Scientist",
-    "oracle_text": "Strange new worlds - {6}: This creature gets +2/+2 until end of turn. This ability costs {X} less to activate, where X is the number of differently named lands you control. Activate only once each turn.",
-    "rarity": "common",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T17:28:29.821356+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trk/184/astute-terraformer?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/2/e/2ef7c30c-3ee6-413d-bd24-476322f36cb8.jpg?1793190989",
-      "small": "https://cards.scryfall.io/small/front/2/e/2ef7c30c-3ee6-413d-bd24-476322f36cb8.jpg?1793190989"
     }
   }
 ]

@@ -5,9 +5,24 @@
     <link>https://scryfall.com</link>
     <description>Automatisch generierter RSS Feed für neu gespoilerte und veröffentlichte Magic: The Gathering Karten via Scryfall.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:56:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 17:53:27 +0000</lastBuildDate>
     <ttl>120</ttl>
     <atom:link rel="self" type="application/rss+xml" href="https://wombart.github.io/mtg-spoiler-rss/feed.xml" />
+    <item>
+      <title>Loxodon Warhammer [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/919/loxodon-warhammer?utm_source=api</link>
+      <guid isPermaLink="false">dba35ac5-7ad3-488a-a006-6b9a1d54eea5:sld</guid>
+      <pubDate>Fri, 11 Dec 2026 17:53:27 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/a/f/afe5552e-6228-44c2-ae49-171e7f0ea957.jpg?1796956479" alt="Loxodon Warhammer" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Loxodon Warhammer&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {3}&lt;/p&gt;
+&lt;p&gt;Typ: Artifact — Equipment&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;Equipped creature gets +3/+0 and has trample and lifelink.&lt;br/&gt;Equip {3}&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/919/loxodon-warhammer?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/a/f/afe5552e-6228-44c2-ae49-171e7f0ea957.jpg?1796956479" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Hazezon, Shaper of Sand [Secret Lair Drop]</title>
       <link>https://scryfall.com/card/sld/7211/hazezon-shaper-of-sand?utm_source=api</link>
@@ -7288,21 +7303,6 @@
 &lt;p&gt;Strange new worlds — This spell costs {X} less to cast, where X is the number of differently named lands you control.&lt;br/&gt;Create two 2/2 black Romulan creature tokens. Draw two cards, then discard a card.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://scryfall.com/card/trk/49/cloak-and-phaser?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://cards.scryfall.io/normal/front/2/d/2d9fb7e7-582d-41e7-be9e-98372505ea44.jpg?1793187986" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Astute Terraformer [Star Trek]</title>
-      <link>https://scryfall.com/card/trk/184/astute-terraformer?utm_source=api</link>
-      <guid isPermaLink="false">c5a7a82e-3c13-4fa1-8bf5-bb85b2890f75:trk</guid>
-      <pubDate>Wed, 28 Oct 2026 17:28:29 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/2/e/2ef7c30c-3ee6-413d-bd24-476322f36cb8.jpg?1793190989" alt="Astute Terraformer" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Astute Terraformer&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {1}{G}&lt;/p&gt;
-&lt;p&gt;Typ: Creature — Vulcan Scientist&lt;/p&gt;
-&lt;p&gt;Seltenheit: Common&lt;/p&gt;
-&lt;p&gt;Set: Star Trek&lt;/p&gt;
-&lt;p&gt;Strange new worlds - {6}: This creature gets +2/+2 until end of turn. This ability costs {X} less to activate, where X is the number of differently named lands you control. Activate only once each turn.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trk/184/astute-terraformer?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/2/e/2ef7c30c-3ee6-413d-bd24-476322f36cb8.jpg?1793190989" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
