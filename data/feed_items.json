@@ -1,5 +1,329 @@
 [
   {
+    "id": "0f9fef7d-7e55-4f94-a5e0-6707ab26835e",
+    "oracle_id": "65e1558c-6b09-4ddc-b520-f19f4fb972af",
+    "name": "Blue Elemental Blast",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{U}",
+    "type_line": "Instant",
+    "oracle_text": "Choose one —\n• Counter target red spell.\n• Destroy target red permanent.",
+    "rarity": "rare",
+    "released_at": "2026-12-16",
+    "discovered_at": "2026-12-15T04:45:50.479162+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/2605/blue-elemental-blast?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/0/f/0f9fef7d-7e55-4f94-a5e0-6707ab26835e.jpg?1797250415",
+      "small": "https://cards.scryfall.io/small/front/0/f/0f9fef7d-7e55-4f94-a5e0-6707ab26835e.jpg?1797250415"
+    }
+  },
+  {
+    "id": "19cd0c16-ade9-4d13-be15-678d24ee45c0",
+    "oracle_id": "3beed054-a099-4887-b1bd-39cf9e514e94",
+    "name": "Scurry of Squirrels",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{2}{G}",
+    "type_line": "Creature — Squirrel Scout",
+    "oracle_text": "Myriad, myriad (Whenever this creature attacks, for each opponent other than defending player, you may create a token that's a copy of this creature that's tapped and attacking that player or a planeswalker they control. Then do it again. Exile the tokens at end of combat.)\nWhenever this creature deals combat damage to a player, put a +1/+1 counter on target creature you control.",
+    "rarity": "rare",
+    "released_at": "2026-12-16",
+    "discovered_at": "2026-12-15T04:45:50.479162+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/2585/scurry-of-squirrels?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/1/9/19cd0c16-ade9-4d13-be15-678d24ee45c0.jpg?1797251187",
+      "small": "https://cards.scryfall.io/small/front/1/9/19cd0c16-ade9-4d13-be15-678d24ee45c0.jpg?1797251187"
+    }
+  },
+  {
+    "id": "2199881a-e3b2-4a98-8ef0-749d9ce8204e",
+    "oracle_id": "2d584333-b25e-4291-a2c9-80c6d9f8732a",
+    "name": "Squirrel Nest",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{1}{G}{G}",
+    "type_line": "Enchantment — Aura",
+    "oracle_text": "Enchant land\nEnchanted land has \"{T}: Create a 1/1 green Squirrel creature token.\"",
+    "rarity": "rare",
+    "released_at": "2026-12-16",
+    "discovered_at": "2026-12-15T04:45:50.479162+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/2586/squirrel-nest?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/2/1/2199881a-e3b2-4a98-8ef0-749d9ce8204e.jpg?1797251255",
+      "small": "https://cards.scryfall.io/small/front/2/1/2199881a-e3b2-4a98-8ef0-749d9ce8204e.jpg?1797251255"
+    }
+  },
+  {
+    "id": "4603aa75-3055-4e62-b205-a0ecf8461196",
+    "oracle_id": "44bffa3e-4d31-4f9b-829c-e2066ab2f641",
+    "name": "Honored Dreyleader",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{2}{G}",
+    "type_line": "Creature — Squirrel Warrior",
+    "oracle_text": "Trample\nWhen this creature enters, put a +1/+1 counter on it for each other Squirrel and/or Food you control.\nWhenever another Squirrel or Food you control enters, put a +1/+1 counter on this creature.",
+    "rarity": "rare",
+    "released_at": "2026-12-16",
+    "discovered_at": "2026-12-15T04:45:50.479162+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/2584/honored-dreyleader?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/4/6/4603aa75-3055-4e62-b205-a0ecf8461196.jpg?1797251105",
+      "small": "https://cards.scryfall.io/small/front/4/6/4603aa75-3055-4e62-b205-a0ecf8461196.jpg?1797251105"
+    }
+  },
+  {
+    "id": "5658704b-0155-4058-83e7-73d77dc245fa",
+    "oracle_id": "34515b16-c9a4-4f98-8c77-416a7a523407",
+    "name": "Wrath of God",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{2}{W}{W}",
+    "type_line": "Sorcery",
+    "oracle_text": "Destroy all creatures. They can't be regenerated.",
+    "rarity": "rare",
+    "released_at": "2026-12-16",
+    "discovered_at": "2026-12-15T04:45:50.479162+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/2600/wrath-of-god?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/5/6/5658704b-0155-4058-83e7-73d77dc245fa.jpg?1797250216",
+      "small": "https://cards.scryfall.io/small/front/5/6/5658704b-0155-4058-83e7-73d77dc245fa.jpg?1797250216"
+    }
+  },
+  {
+    "id": "7fd28504-916f-4b9e-8f44-124e3579ee68",
+    "oracle_id": "94f0a572-e91c-4b56-a5d1-6cbbeabd210d",
+    "name": "Infernal Grasp",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{1}{B}",
+    "type_line": "Instant",
+    "oracle_text": "Destroy target creature. You lose 2 life.",
+    "rarity": "rare",
+    "released_at": "2026-12-16",
+    "discovered_at": "2026-12-15T04:45:50.479162+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/2608/infernal-grasp?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/7/f/7fd28504-916f-4b9e-8f44-124e3579ee68.jpg?1797250023",
+      "small": "https://cards.scryfall.io/small/front/7/f/7fd28504-916f-4b9e-8f44-124e3579ee68.jpg?1797250023"
+    }
+  },
+  {
+    "id": "83cb66df-44c8-4d4d-9625-d958811412d1",
+    "oracle_id": "152b91c9-cc07-4ca8-944f-9bc2242a2283",
+    "name": "Whir of Invention",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{X}{U}{U}{U}",
+    "type_line": "Instant",
+    "oracle_text": "Improvise (Your artifacts can help cast this spell. Each artifact you tap after you're done activating mana abilities pays for {1}.)\nSearch your library for an artifact card with mana value X or less, put it onto the battlefield, then shuffle.",
+    "rarity": "rare",
+    "released_at": "2026-12-16",
+    "discovered_at": "2026-12-15T04:45:50.479162+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/2602/whir-of-invention?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/8/3/83cb66df-44c8-4d4d-9625-d958811412d1.jpg?1797250309",
+      "small": "https://cards.scryfall.io/small/front/8/3/83cb66df-44c8-4d4d-9625-d958811412d1.jpg?1797250309"
+    }
+  },
+  {
+    "id": "8e652422-c97f-4b5d-95cc-b84c330da09e",
+    "oracle_id": "932668fa-d6e3-41c0-ad0c-8e0a00e68d11",
+    "name": "Decree of Pain",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{6}{B}{B}",
+    "type_line": "Sorcery",
+    "oracle_text": "Destroy all creatures. They can't be regenerated. Draw a card for each creature destroyed this way.\nCycling {3}{B}{B} ({3}{B}{B}, Discard this card: Draw a card.)\nWhen you cycle this card, all creatures get -2/-2 until end of turn.",
+    "rarity": "rare",
+    "released_at": "2026-12-16",
+    "discovered_at": "2026-12-15T04:45:50.479162+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/2603/decree-of-pain?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/8/e/8e652422-c97f-4b5d-95cc-b84c330da09e.jpg?1797250347",
+      "small": "https://cards.scryfall.io/small/front/8/e/8e652422-c97f-4b5d-95cc-b84c330da09e.jpg?1797250347"
+    }
+  },
+  {
+    "id": "aa9e7450-d3ca-4289-ad5f-857e74acc0d5",
+    "oracle_id": "c20a96f7-aa5a-4c15-b8b1-806685c99b27",
+    "name": "Bolt Bend",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{3}{R}",
+    "type_line": "Instant",
+    "oracle_text": "This spell costs {3} less to cast if you control a creature with power 4 or greater.\nChange the target of target spell or ability with a single target.",
+    "rarity": "rare",
+    "released_at": "2026-12-16",
+    "discovered_at": "2026-12-15T04:45:50.479162+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/2601/bolt-bend?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/a/a/aa9e7450-d3ca-4289-ad5f-857e74acc0d5.jpg?1797250264",
+      "small": "https://cards.scryfall.io/small/front/a/a/aa9e7450-d3ca-4289-ad5f-857e74acc0d5.jpg?1797250264"
+    }
+  },
+  {
+    "id": "ac677309-846e-4bd8-8263-5d5bcf130083",
+    "oracle_id": "4b508087-99da-4eb1-8b12-29162f2ec85d",
+    "name": "Swarmyard",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "",
+    "type_line": "Land",
+    "oracle_text": "{T}: Add {C}.\n{T}: Regenerate target Insect, Rat, Spider, or Squirrel. (The next time it would be destroyed this turn, instead tap it, remove it from combat, and heal all damage on it.)",
+    "rarity": "rare",
+    "released_at": "2026-12-16",
+    "discovered_at": "2026-12-15T04:45:50.479162+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/2588/swarmyard?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/a/c/ac677309-846e-4bd8-8263-5d5bcf130083.jpg?1797251458",
+      "small": "https://cards.scryfall.io/small/front/a/c/ac677309-846e-4bd8-8263-5d5bcf130083.jpg?1797251458"
+    }
+  },
+  {
+    "id": "c89ac5e4-8b53-45f3-9b2d-9a3751e07e48",
+    "oracle_id": "6d56aeb1-0a50-46b6-abdb-cd6575a98dc3",
+    "name": "Praetor's Grasp",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{1}{B}{B}",
+    "type_line": "Sorcery",
+    "oracle_text": "Search target opponent's library for a card and exile it face down. Then that player shuffles. You may play that card for as long as it remains exiled.",
+    "rarity": "rare",
+    "released_at": "2026-12-16",
+    "discovered_at": "2026-12-15T04:45:50.479162+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/2606/praetors-grasp?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/c/8/c89ac5e4-8b53-45f3-9b2d-9a3751e07e48.jpg?1797249891",
+      "small": "https://cards.scryfall.io/small/front/c/8/c89ac5e4-8b53-45f3-9b2d-9a3751e07e48.jpg?1797249891"
+    }
+  },
+  {
+    "id": "caf0ac88-425b-4a3a-ab7e-13394345005a",
+    "oracle_id": "bb329a5c-b9f9-4973-a53f-090024146325",
+    "name": "Red Elemental Blast",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{R}",
+    "type_line": "Instant",
+    "oracle_text": "Choose one —\n• Counter target blue spell.\n• Destroy target blue permanent.",
+    "rarity": "rare",
+    "released_at": "2026-12-16",
+    "discovered_at": "2026-12-15T04:45:50.479162+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/2604/red-elemental-blast?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/c/a/caf0ac88-425b-4a3a-ab7e-13394345005a.jpg?1797250386",
+      "small": "https://cards.scryfall.io/small/front/c/a/caf0ac88-425b-4a3a-ab7e-13394345005a.jpg?1797250386"
+    }
+  },
+  {
+    "id": "d50d9897-b741-4ac9-ad87-1777ec194260",
+    "oracle_id": "94a844d2-0574-45a7-b347-e0e329767c42",
+    "name": "Necropotence",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{B}{B}{B}",
+    "type_line": "Enchantment",
+    "oracle_text": "Skip your draw step.\nWhenever you discard a card, exile that card from your graveyard.\nPay 1 life: Exile the top card of your library face down. Put that card into your hand at the beginning of your next end step.",
+    "rarity": "mythic",
+    "released_at": "2026-12-16",
+    "discovered_at": "2026-12-15T04:45:50.479162+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/2609/necropotence?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/d/5/d50d9897-b741-4ac9-ad87-1777ec194260.jpg?1797250102",
+      "small": "https://cards.scryfall.io/small/front/d/5/d50d9897-b741-4ac9-ad87-1777ec194260.jpg?1797250102"
+    }
+  },
+  {
+    "id": "d9e74d56-a285-42d0-9c56-b136ad28a3bb",
+    "oracle_id": "e71f4fe8-2ecd-450b-8c41-5e38d749f59d",
+    "name": "Druid's Call",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{1}{G}",
+    "type_line": "Enchantment — Aura",
+    "oracle_text": "Enchant creature\nWhenever enchanted creature is dealt damage, its controller creates that many 1/1 green Squirrel creature tokens.",
+    "rarity": "rare",
+    "released_at": "2026-12-16",
+    "discovered_at": "2026-12-15T04:45:50.479162+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/2583/druids-call?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/d/9/d9e74d56-a285-42d0-9c56-b136ad28a3bb.jpg?1797250850",
+      "small": "https://cards.scryfall.io/small/front/d/9/d9e74d56-a285-42d0-9c56-b136ad28a3bb.jpg?1797250850"
+    }
+  },
+  {
+    "id": "dc4b4ac5-aad4-488e-b5e1-7ccc52a936c9",
+    "oracle_id": "652e71a9-e46f-41b3-8695-76b3606b1955",
+    "name": "Court of Ambition",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{2}{B}{B}",
+    "type_line": "Enchantment",
+    "oracle_text": "When this enchantment enters, you become the monarch.\nAt the beginning of your upkeep, each opponent loses 3 life unless they discard a card. If you're the monarch, instead each opponent loses 6 life unless they discard two cards.",
+    "rarity": "rare",
+    "released_at": "2026-12-16",
+    "discovered_at": "2026-12-15T04:45:50.479162+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/2607/court-of-ambition?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/d/c/dc4b4ac5-aad4-488e-b5e1-7ccc52a936c9.jpg?1797249946",
+      "small": "https://cards.scryfall.io/small/front/d/c/dc4b4ac5-aad4-488e-b5e1-7ccc52a936c9.jpg?1797249946"
+    }
+  },
+  {
+    "id": "9538bf7c-f6d9-4fb1-bc52-baac6983ab73",
+    "oracle_id": "2495a90b-ecfb-4217-ad08-31d6d15d1dcc",
+    "name": "Heroes of Bloomburrow",
+    "set": "hho",
+    "set_name": "Happy Holidays",
+    "mana_cost": "{W}{U}{B}{R}{G}",
+    "type_line": "Legendary Creature — Mouse Otter Squirrel",
+    "oracle_text": "When Heroes of Bloomburrow enter, if they're not a token, create two tokens that are copies of them, except the tokens are 1/1 and aren't legendary.\nWhen Heroes of Bloomburrow enter, choose a keyword on an animal creature on the battlefield.\nHeroes of Bloomburrow and other animals you control have the chosen ability.",
+    "rarity": "mythic",
+    "released_at": "2026-12-14",
+    "discovered_at": "2026-12-15T04:45:50.479162+00:00",
+    "scryfall_uri": "https://scryfall.com/card/hho/26p/heroes-of-bloomburrow?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/9/5/9538bf7c-f6d9-4fb1-bc52-baac6983ab73.jpg?1797285448",
+      "small": "https://cards.scryfall.io/small/front/9/5/9538bf7c-f6d9-4fb1-bc52-baac6983ab73.jpg?1797285448"
+    }
+  },
+  {
+    "id": "9c9285e2-628a-40e6-a765-e1a609a27146",
+    "oracle_id": "bee64534-049b-4867-a045-454ce084807a",
+    "name": "Feldon's Candy Cane",
+    "set": "hho",
+    "set_name": "Happy Holidays",
+    "mana_cost": "{1}{R}{W}",
+    "type_line": "Artifact",
+    "oracle_text": "Whenever one or more cards leave your graveyard, create a Food token. (You can use candy to represent Food tokens!)\nWhenever you sacrifice a Food by eating it, exile the top card of your library. You may play that card this turn. (You can eat it if it's candy!)",
+    "rarity": "rare",
+    "released_at": "2026-12-14",
+    "discovered_at": "2026-12-15T04:45:50.479162+00:00",
+    "scryfall_uri": "https://scryfall.com/card/hho/26/feldons-candy-cane?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/9/c/9c9285e2-628a-40e6-a765-e1a609a27146.jpg?1797264834",
+      "small": "https://cards.scryfall.io/small/front/9/c/9c9285e2-628a-40e6-a765-e1a609a27146.jpg?1797264834"
+    }
+  },
+  {
+    "id": "75c31f4b-fae3-4c06-8cd4-c146870e81b1",
+    "oracle_id": "6a42660d-301a-4238-82a7-52acbb5ce100",
+    "name": "Southport Keep",
+    "set": "ph23",
+    "set_name": "2023 Heroes of the Realm",
+    "mana_cost": "",
+    "type_line": "Legendary Land",
+    "oracle_text": "{T}: Add {C}.\nHybrid Work — {T}: Choose a hybrid symbol on a permanent you control. Add one mana of each of its colors.\nMitzy's Might — {5}: Southport Keep becomes a 4/4 red Dragon creature with flying and vigilance until end of turn. It's still a land.",
+    "rarity": "mythic",
+    "released_at": "2023-12-01",
+    "discovered_at": "2026-12-15T04:45:50.479162+00:00",
+    "scryfall_uri": "https://scryfall.com/card/ph23/4/southport-keep?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/7/5/75c31f4b-fae3-4c06-8cd4-c146870e81b1.jpg?1797284642",
+      "small": "https://cards.scryfall.io/small/front/7/5/75c31f4b-fae3-4c06-8cd4-c146870e81b1.jpg?1797284642"
+    }
+  },
+  {
     "id": "afe5552e-6228-44c2-ae49-171e7f0ea957",
     "oracle_id": "dba35ac5-7ad3-488a-a006-6b9a1d54eea5",
     "name": "Loxodon Warhammer",
@@ -9674,330 +9998,6 @@
     "image_uris": {
       "normal": "https://cards.scryfall.io/normal/front/e/4/e4dbd98c-5d78-4a15-995e-6baee2116f5d.jpg?1793197575",
       "small": "https://cards.scryfall.io/small/front/e/4/e4dbd98c-5d78-4a15-995e-6baee2116f5d.jpg?1793197575"
-    }
-  },
-  {
-    "id": "e55c4edd-cd5f-4cc6-9fae-730a5fabd3a0",
-    "oracle_id": "a6f38908-aa4f-4f99-a28e-85d11dab52e4",
-    "name": "Ruinous Ultimatum",
-    "set": "trc",
-    "set_name": "Star Trek Commander",
-    "mana_cost": "{R}{R}{W}{W}{W}{B}{B}",
-    "type_line": "Sorcery",
-    "oracle_text": "Destroy all nonland permanents your opponents control.",
-    "rarity": "rare",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T21:56:07.236960+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trc/479/ruinous-ultimatum?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/e/5/e55c4edd-cd5f-4cc6-9fae-730a5fabd3a0.jpg?1793197540",
-      "small": "https://cards.scryfall.io/small/front/e/5/e55c4edd-cd5f-4cc6-9fae-730a5fabd3a0.jpg?1793197540"
-    }
-  },
-  {
-    "id": "e7a56859-1946-47bc-8316-07ab7d0554ec",
-    "oracle_id": "072db429-3838-42ba-89b6-e26cbce22af9",
-    "name": "Pest Control",
-    "set": "trc",
-    "set_name": "Star Trek Commander",
-    "mana_cost": "{W}{B}",
-    "type_line": "Sorcery",
-    "oracle_text": "Destroy all nonland permanents with mana value 1 or less.\nCycling {2} ({2}, Discard this card: Draw a card.)",
-    "rarity": "mythic",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T21:56:07.236960+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trc/477/pest-control?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/e/7/e7a56859-1946-47bc-8316-07ab7d0554ec.jpg?1793197527",
-      "small": "https://cards.scryfall.io/small/front/e/7/e7a56859-1946-47bc-8316-07ab7d0554ec.jpg?1793197527"
-    }
-  },
-  {
-    "id": "e8fcf84c-0c2e-42c4-b860-622227e3cde3",
-    "oracle_id": "c02c5547-b9c9-4b2d-9d12-e87bfba8f2d2",
-    "name": "Herald's Horn",
-    "set": "trc",
-    "set_name": "Star Trek Commander",
-    "mana_cost": "{3}",
-    "type_line": "Artifact",
-    "oracle_text": "As this artifact enters, choose a creature type.\nCreature spells you cast of the chosen type cost {1} less to cast.\nAt the beginning of your upkeep, look at the top card of your library. If it's a creature card of the chosen type, you may reveal it and put it into your hand.",
-    "rarity": "uncommon",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T21:56:07.236960+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trc/493/heralds-horn?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/e/8/e8fcf84c-0c2e-42c4-b860-622227e3cde3.jpg?1793197563",
-      "small": "https://cards.scryfall.io/small/front/e/8/e8fcf84c-0c2e-42c4-b860-622227e3cde3.jpg?1793197563"
-    }
-  },
-  {
-    "id": "ebd459db-bde4-4410-b0f4-4ef6bffd956b",
-    "oracle_id": "bce974a2-d9ad-4ef5-bc2e-7aa2833a39f5",
-    "name": "Sins of the Father",
-    "set": "trc",
-    "set_name": "Star Trek Commander",
-    "mana_cost": "{3}{B}{R}",
-    "type_line": "Enchantment — Saga",
-    "oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Each opponent sacrifices a nontoken creature of their choice.\nII — For each opponent, you create a 2/1 red Klingon Warrior creature token with haste.\nIII — Exile target player's graveyard. Each opponent loses life equal to the number of creature cards exiled this way.",
-    "rarity": "rare",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T21:56:07.236960+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trc/104/sins-of-the-father?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/e/b/ebd459db-bde4-4410-b0f4-4ef6bffd956b.jpg?1793197425",
-      "small": "https://cards.scryfall.io/small/front/e/b/ebd459db-bde4-4410-b0f4-4ef6bffd956b.jpg?1793197425"
-    }
-  },
-  {
-    "id": "ee9d77bb-ed05-49d9-8ced-d956101d3c65",
-    "oracle_id": "5e15ff93-99a0-4000-918e-4bd2c257188d",
-    "name": "Combat Celebrant",
-    "set": "trc",
-    "set_name": "Star Trek Commander",
-    "mana_cost": "{2}{R}",
-    "type_line": "Creature — Human Warrior",
-    "oracle_text": "If this creature hasn't been exerted this turn, you may exert it as it attacks. When you do, untap all other creatures you control and after this phase, there is an additional combat phase. (An exerted creature won't untap during your next untap step.)",
-    "rarity": "mythic",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T21:56:07.236960+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trc/451/combat-celebrant?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/e/e/ee9d77bb-ed05-49d9-8ced-d956101d3c65.jpg?1793197493",
-      "small": "https://cards.scryfall.io/small/front/e/e/ee9d77bb-ed05-49d9-8ced-d956101d3c65.jpg?1793197493"
-    }
-  },
-  {
-    "id": "efcacf88-b6f2-4acd-948e-04dad8ea472d",
-    "oracle_id": "390f1b56-264e-4336-83be-dc1fe79bfdcf",
-    "name": "Smoldering Marsh",
-    "set": "trc",
-    "set_name": "Star Trek Commander",
-    "mana_cost": "",
-    "type_line": "Land — Swamp Mountain",
-    "oracle_text": "({T}: Add {B} or {R}.)\nThis land enters tapped unless you control two or more basic lands.",
-    "rarity": "rare",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T21:56:07.236960+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trc/560/smoldering-marsh?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/e/f/efcacf88-b6f2-4acd-948e-04dad8ea472d.jpg?1793197613",
-      "small": "https://cards.scryfall.io/small/front/e/f/efcacf88-b6f2-4acd-948e-04dad8ea472d.jpg?1793197613"
-    }
-  },
-  {
-    "id": "fadaa56c-5d59-4c4c-bece-9c407cedd05b",
-    "oracle_id": "b5697e53-eb2f-482b-8b4a-1dad165ac16f",
-    "name": "Gagh Slinger",
-    "set": "trc",
-    "set_name": "Star Trek Commander",
-    "mana_cost": "{2}{R}",
-    "type_line": "Creature — Klingon Warrior",
-    "oracle_text": "Klingon spells and Warrior spells you cast cost {1} less to cast.\nWhenever another Klingon or Warrior you control enters, this creature deals 1 damage to each opponent.",
-    "rarity": "rare",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T21:56:07.236960+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trc/66/gagh-slinger?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/f/a/fadaa56c-5d59-4c4c-bece-9c407cedd05b.jpg?1793197011",
-      "small": "https://cards.scryfall.io/small/front/f/a/fadaa56c-5d59-4c4c-bece-9c407cedd05b.jpg?1793197011"
-    }
-  },
-  {
-    "id": "7c989529-2aec-4635-b4aa-667bd22ef1f1",
-    "oracle_id": "d89f34e4-8628-4faf-89e6-c9c16023ae8b",
-    "name": "Nyota Uhura, Communications",
-    "set": "pf26",
-    "set_name": "MagicFest 2026",
-    "mana_cost": "{2}{U}",
-    "type_line": "Legendary Creature — Human Officer",
-    "oracle_text": "Hailing Frequencies — As Nyota Uhura enters, choose a number between 0 and 10.\nOpen a Channel — Whenever an opponent casts a spell with mana value equal to the chosen number, you draw a card.",
-    "rarity": "rare",
-    "released_at": "2026-12-04",
-    "discovered_at": "2026-10-28T17:28:29.821356+00:00",
-    "scryfall_uri": "https://scryfall.com/card/pf26/19/nyota-uhura-communications?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/7/c/7c989529-2aec-4635-b4aa-667bd22ef1f1.jpg?1793186933",
-      "small": "https://cards.scryfall.io/small/front/7/c/7c989529-2aec-4635-b4aa-667bd22ef1f1.jpg?1793186933"
-    }
-  },
-  {
-    "id": "09ee57fa-c301-4278-9db6-8d6ebab7ce38",
-    "oracle_id": "d5e2ca35-053e-4155-97e7-73f75ae87d52",
-    "name": "La Forge, Thoughtful as Ever",
-    "set": "trc",
-    "set_name": "Star Trek Commander",
-    "mana_cost": "{3}{U}",
-    "type_line": "Legendary Creature — Human Artificer",
-    "oracle_text": "{T}: For each permanent you control that you've put a counter on this turn, create a 1/1 blue Faerie creature token with flying.",
-    "rarity": "rare",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T17:28:29.821356+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trc/188/la-forge-thoughtful-as-ever?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/0/9/09ee57fa-c301-4278-9db6-8d6ebab7ce38.jpg?1793187674",
-      "small": "https://cards.scryfall.io/small/front/0/9/09ee57fa-c301-4278-9db6-8d6ebab7ce38.jpg?1793187674"
-    }
-  },
-  {
-    "id": "158bbb41-a954-4bd2-8414-8bf1c275f7cf",
-    "oracle_id": "0fdfe986-0216-468b-aac8-bbcf588fd894",
-    "name": "Arcum Dagsson",
-    "set": "sds",
-    "set_name": "Stardates",
-    "mana_cost": "{3}{U}",
-    "type_line": "Legendary Creature — Human Artificer",
-    "oracle_text": "{T}: Target artifact creature's controller sacrifices it. That player may search their library for a noncreature artifact card, put it onto the battlefield, then shuffle.",
-    "rarity": "mythic",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T17:28:29.821356+00:00",
-    "scryfall_uri": "https://scryfall.com/card/sds/7/arcum-dagsson?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/1/5/158bbb41-a954-4bd2-8414-8bf1c275f7cf.jpg?1793187334",
-      "small": "https://cards.scryfall.io/small/front/1/5/158bbb41-a954-4bd2-8414-8bf1c275f7cf.jpg?1793187334"
-    }
-  },
-  {
-    "id": "1a4903bb-3df8-4852-a655-62d0757421c7",
-    "oracle_id": "761021ce-4559-464e-aa03-85c2fe78e267",
-    "name": "Rishkar, Peema Renegade",
-    "set": "sds",
-    "set_name": "Stardates",
-    "mana_cost": "{2}{G}",
-    "type_line": "Legendary Creature — Elf Druid",
-    "oracle_text": "When Rishkar enters, put a +1/+1 counter on each of up to two target creatures.\nEach creature you control with a counter on it has \"{T}: Add {G}.\"",
-    "rarity": "mythic",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T17:28:29.821356+00:00",
-    "scryfall_uri": "https://scryfall.com/card/sds/14/rishkar-peema-renegade?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/1/a/1a4903bb-3df8-4852-a655-62d0757421c7.jpg?1793187411",
-      "small": "https://cards.scryfall.io/small/front/1/a/1a4903bb-3df8-4852-a655-62d0757421c7.jpg?1793187411"
-    }
-  },
-  {
-    "id": "1ddcb7a0-d5ab-44e3-8579-657c2b6c0222",
-    "oracle_id": "a9a84fbb-0972-4a3d-bdae-a3b01219b35d",
-    "name": "Thada Adel, Acquisitor",
-    "set": "sds",
-    "set_name": "Stardates",
-    "mana_cost": "{1}{U}{U}",
-    "type_line": "Legendary Creature — Merfolk Rogue",
-    "oracle_text": "Islandwalk (This creature can't be blocked as long as defending player controls an Island.)\nWhenever Thada Adel deals combat damage to a player, search that player's library for an artifact card and exile it. Then that player shuffles. Until end of turn, you may play that card.",
-    "rarity": "mythic",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T17:28:29.821356+00:00",
-    "scryfall_uri": "https://scryfall.com/card/sds/5/thada-adel-acquisitor?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/1/d/1ddcb7a0-d5ab-44e3-8579-657c2b6c0222.jpg?1793187318",
-      "small": "https://cards.scryfall.io/small/front/1/d/1ddcb7a0-d5ab-44e3-8579-657c2b6c0222.jpg?1793187318"
-    }
-  },
-  {
-    "id": "23166580-9676-4025-916b-864568c2e59d",
-    "oracle_id": "690d0d8f-48b9-40a6-b881-6f17ac19bf3b",
-    "name": "Pattern Buffer Preservation",
-    "set": "trk",
-    "set_name": "Star Trek",
-    "mana_cost": "{1}{B}",
-    "type_line": "Sorcery",
-    "oracle_text": "Look at the top two cards of your library. Put one of them into your hand and the other into your graveyard.\nBeam me up {1}{B} (You may cast this card from your graveyard for {1}{B} if you also return a creature you control to its owner's hand. Then exile this spell.)",
-    "rarity": "common",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T17:28:29.821356+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trk/123/pattern-buffer-preservation?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/2/3/23166580-9676-4025-916b-864568c2e59d.jpg?1793191145",
-      "small": "https://cards.scryfall.io/small/front/2/3/23166580-9676-4025-916b-864568c2e59d.jpg?1793191145"
-    }
-  },
-  {
-    "id": "250f9c29-560a-448f-92c9-4f2b6f1b2b50",
-    "oracle_id": "9565feaf-252d-43c2-a28e-4291c9ff5872",
-    "name": "Sulu, Heroic Helmsman",
-    "set": "trc",
-    "set_name": "Star Trek Commander",
-    "mana_cost": "{1}{W}",
-    "type_line": "Legendary Creature — Human Pilot",
-    "oracle_text": "Sulu stations Spacecraft and crews Vehicles as though his power were tripled.",
-    "rarity": "rare",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T17:28:29.821356+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trc/185/sulu-heroic-helmsman?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/2/5/250f9c29-560a-448f-92c9-4f2b6f1b2b50.jpg?1793187650",
-      "small": "https://cards.scryfall.io/small/front/2/5/250f9c29-560a-448f-92c9-4f2b6f1b2b50.jpg?1793187650"
-    }
-  },
-  {
-    "id": "25e552e6-43e0-4a1f-b17f-a41569182e11",
-    "oracle_id": "72c51539-5f15-4636-8cb8-b688cf53f431",
-    "name": "Sarek, Federation Ambassador",
-    "set": "trk",
-    "set_name": "Star Trek",
-    "mana_cost": "{1}{G}{W}{U}",
-    "type_line": "Legendary Creature — Vulcan Advisor",
-    "oracle_text": "Federation — At the beginning of combat on your turn, draw a card for every five creature types among non-Borg creatures you control. If you draw three or more cards this way, put two +1/+1 counters on each creature you control.",
-    "rarity": "rare",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T17:28:29.821356+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trk/425/sarek-federation-ambassador?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/2/5/25e552e6-43e0-4a1f-b17f-a41569182e11.jpg?1793190946",
-      "small": "https://cards.scryfall.io/small/front/2/5/25e552e6-43e0-4a1f-b17f-a41569182e11.jpg?1793190946"
-    }
-  },
-  {
-    "id": "2a22afed-3256-4f19-8f0a-d28461ea7263",
-    "oracle_id": "2da232d8-580f-4116-b977-2c59cd21b5a4",
-    "name": "Hull Breach",
-    "set": "sds",
-    "set_name": "Stardates",
-    "mana_cost": "{R}{G}",
-    "type_line": "Sorcery",
-    "oracle_text": "Choose one —\n• Destroy target artifact.\n• Destroy target enchantment.\n• Destroy target artifact and target enchantment.",
-    "rarity": "mythic",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T17:28:29.821356+00:00",
-    "scryfall_uri": "https://scryfall.com/card/sds/18/hull-breach?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/2/a/2a22afed-3256-4f19-8f0a-d28461ea7263.jpg?1793187436",
-      "small": "https://cards.scryfall.io/small/front/2/a/2a22afed-3256-4f19-8f0a-d28461ea7263.jpg?1793187436"
-    }
-  },
-  {
-    "id": "2c0b7e4c-5895-4fcf-809d-9be5fb69ecff",
-    "oracle_id": "f6476884-f73f-465f-8e7f-ea312a5b306d",
-    "name": "Loot, Exuberant Explorer",
-    "set": "sds",
-    "set_name": "Stardates",
-    "mana_cost": "{2}{G}",
-    "type_line": "Legendary Creature — Beast Noble",
-    "oracle_text": "You may play an additional land on each of your turns.\n{4}{G}{G}, {T}: Look at the top six cards of your library. You may reveal a creature card with mana value less than or equal to the number of lands you control from among them and put it onto the battlefield. Put the rest on the bottom in a random order.",
-    "rarity": "mythic",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T17:28:29.821356+00:00",
-    "scryfall_uri": "https://scryfall.com/card/sds/13/loot-exuberant-explorer?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/2/c/2c0b7e4c-5895-4fcf-809d-9be5fb69ecff.jpg?1793187403",
-      "small": "https://cards.scryfall.io/small/front/2/c/2c0b7e4c-5895-4fcf-809d-9be5fb69ecff.jpg?1793187403"
-    }
-  },
-  {
-    "id": "2d9fb7e7-582d-41e7-be9e-98372505ea44",
-    "oracle_id": "668a9b6b-731c-4127-9c88-1c6112ffd590",
-    "name": "Cloak and Phaser",
-    "set": "trk",
-    "set_name": "Star Trek",
-    "mana_cost": "{8}{U}",
-    "type_line": "Sorcery",
-    "oracle_text": "Strange new worlds — This spell costs {X} less to cast, where X is the number of differently named lands you control.\nCreate two 2/2 black Romulan creature tokens. Draw two cards, then discard a card.",
-    "rarity": "uncommon",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T17:28:29.821356+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trk/49/cloak-and-phaser?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/2/d/2d9fb7e7-582d-41e7-be9e-98372505ea44.jpg?1793187986",
-      "small": "https://cards.scryfall.io/small/front/2/d/2d9fb7e7-582d-41e7-be9e-98372505ea44.jpg?1793187986"
     }
   }
 ]

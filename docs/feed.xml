@@ -5,9 +5,277 @@
     <link>https://scryfall.com</link>
     <description>Automatisch generierter RSS Feed für neu gespoilerte und veröffentlichte Magic: The Gathering Karten via Scryfall.</description>
     <language>de-DE</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:53:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 04:45:50 +0000</lastBuildDate>
     <ttl>120</ttl>
     <atom:link rel="self" type="application/rss+xml" href="https://wombart.github.io/mtg-spoiler-rss/feed.xml" />
+    <item>
+      <title>Blue Elemental Blast [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/2605/blue-elemental-blast?utm_source=api</link>
+      <guid isPermaLink="false">65e1558c-6b09-4ddc-b520-f19f4fb972af:sld</guid>
+      <pubDate>Tue, 15 Dec 2026 04:45:50 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/0/f/0f9fef7d-7e55-4f94-a5e0-6707ab26835e.jpg?1797250415" alt="Blue Elemental Blast" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Blue Elemental Blast&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {U}&lt;/p&gt;
+&lt;p&gt;Typ: Instant&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;Choose one —&lt;br/&gt;• Counter target red spell.&lt;br/&gt;• Destroy target red permanent.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/2605/blue-elemental-blast?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/0/f/0f9fef7d-7e55-4f94-a5e0-6707ab26835e.jpg?1797250415" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Scurry of Squirrels [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/2585/scurry-of-squirrels?utm_source=api</link>
+      <guid isPermaLink="false">3beed054-a099-4887-b1bd-39cf9e514e94:sld</guid>
+      <pubDate>Tue, 15 Dec 2026 04:45:50 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/1/9/19cd0c16-ade9-4d13-be15-678d24ee45c0.jpg?1797251187" alt="Scurry of Squirrels" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Scurry of Squirrels&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {2}{G}&lt;/p&gt;
+&lt;p&gt;Typ: Creature — Squirrel Scout&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;Myriad, myriad (Whenever this creature attacks, for each opponent other than defending player, you may create a token that&amp;#x27;s a copy of this creature that&amp;#x27;s tapped and attacking that player or a planeswalker they control. Then do it again. Exile the tokens at end of combat.)&lt;br/&gt;Whenever this creature deals combat damage to a player, put a +1/+1 counter on target creature you control.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/2585/scurry-of-squirrels?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/1/9/19cd0c16-ade9-4d13-be15-678d24ee45c0.jpg?1797251187" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Squirrel Nest [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/2586/squirrel-nest?utm_source=api</link>
+      <guid isPermaLink="false">2d584333-b25e-4291-a2c9-80c6d9f8732a:sld</guid>
+      <pubDate>Tue, 15 Dec 2026 04:45:50 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/2/1/2199881a-e3b2-4a98-8ef0-749d9ce8204e.jpg?1797251255" alt="Squirrel Nest" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Squirrel Nest&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {1}{G}{G}&lt;/p&gt;
+&lt;p&gt;Typ: Enchantment — Aura&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;Enchant land&lt;br/&gt;Enchanted land has &amp;quot;{T}: Create a 1/1 green Squirrel creature token.&amp;quot;&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/2586/squirrel-nest?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/2/1/2199881a-e3b2-4a98-8ef0-749d9ce8204e.jpg?1797251255" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Honored Dreyleader [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/2584/honored-dreyleader?utm_source=api</link>
+      <guid isPermaLink="false">44bffa3e-4d31-4f9b-829c-e2066ab2f641:sld</guid>
+      <pubDate>Tue, 15 Dec 2026 04:45:50 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/4/6/4603aa75-3055-4e62-b205-a0ecf8461196.jpg?1797251105" alt="Honored Dreyleader" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Honored Dreyleader&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {2}{G}&lt;/p&gt;
+&lt;p&gt;Typ: Creature — Squirrel Warrior&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;Trample&lt;br/&gt;When this creature enters, put a +1/+1 counter on it for each other Squirrel and/or Food you control.&lt;br/&gt;Whenever another Squirrel or Food you control enters, put a +1/+1 counter on this creature.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/2584/honored-dreyleader?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/4/6/4603aa75-3055-4e62-b205-a0ecf8461196.jpg?1797251105" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Wrath of God [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/2600/wrath-of-god?utm_source=api</link>
+      <guid isPermaLink="false">34515b16-c9a4-4f98-8c77-416a7a523407:sld</guid>
+      <pubDate>Tue, 15 Dec 2026 04:45:50 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/5/6/5658704b-0155-4058-83e7-73d77dc245fa.jpg?1797250216" alt="Wrath of God" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Wrath of God&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {2}{W}{W}&lt;/p&gt;
+&lt;p&gt;Typ: Sorcery&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;Destroy all creatures. They can&amp;#x27;t be regenerated.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/2600/wrath-of-god?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/5/6/5658704b-0155-4058-83e7-73d77dc245fa.jpg?1797250216" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Infernal Grasp [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/2608/infernal-grasp?utm_source=api</link>
+      <guid isPermaLink="false">94f0a572-e91c-4b56-a5d1-6cbbeabd210d:sld</guid>
+      <pubDate>Tue, 15 Dec 2026 04:45:50 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/7/f/7fd28504-916f-4b9e-8f44-124e3579ee68.jpg?1797250023" alt="Infernal Grasp" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Infernal Grasp&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {1}{B}&lt;/p&gt;
+&lt;p&gt;Typ: Instant&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;Destroy target creature. You lose 2 life.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/2608/infernal-grasp?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/7/f/7fd28504-916f-4b9e-8f44-124e3579ee68.jpg?1797250023" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Whir of Invention [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/2602/whir-of-invention?utm_source=api</link>
+      <guid isPermaLink="false">152b91c9-cc07-4ca8-944f-9bc2242a2283:sld</guid>
+      <pubDate>Tue, 15 Dec 2026 04:45:50 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/8/3/83cb66df-44c8-4d4d-9625-d958811412d1.jpg?1797250309" alt="Whir of Invention" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Whir of Invention&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {X}{U}{U}{U}&lt;/p&gt;
+&lt;p&gt;Typ: Instant&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;Improvise (Your artifacts can help cast this spell. Each artifact you tap after you&amp;#x27;re done activating mana abilities pays for {1}.)&lt;br/&gt;Search your library for an artifact card with mana value X or less, put it onto the battlefield, then shuffle.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/2602/whir-of-invention?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/8/3/83cb66df-44c8-4d4d-9625-d958811412d1.jpg?1797250309" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Decree of Pain [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/2603/decree-of-pain?utm_source=api</link>
+      <guid isPermaLink="false">932668fa-d6e3-41c0-ad0c-8e0a00e68d11:sld</guid>
+      <pubDate>Tue, 15 Dec 2026 04:45:50 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/8/e/8e652422-c97f-4b5d-95cc-b84c330da09e.jpg?1797250347" alt="Decree of Pain" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Decree of Pain&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {6}{B}{B}&lt;/p&gt;
+&lt;p&gt;Typ: Sorcery&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;Destroy all creatures. They can&amp;#x27;t be regenerated. Draw a card for each creature destroyed this way.&lt;br/&gt;Cycling {3}{B}{B} ({3}{B}{B}, Discard this card: Draw a card.)&lt;br/&gt;When you cycle this card, all creatures get -2/-2 until end of turn.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/2603/decree-of-pain?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/8/e/8e652422-c97f-4b5d-95cc-b84c330da09e.jpg?1797250347" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Bolt Bend [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/2601/bolt-bend?utm_source=api</link>
+      <guid isPermaLink="false">c20a96f7-aa5a-4c15-b8b1-806685c99b27:sld</guid>
+      <pubDate>Tue, 15 Dec 2026 04:45:50 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/a/a/aa9e7450-d3ca-4289-ad5f-857e74acc0d5.jpg?1797250264" alt="Bolt Bend" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Bolt Bend&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {3}{R}&lt;/p&gt;
+&lt;p&gt;Typ: Instant&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;This spell costs {3} less to cast if you control a creature with power 4 or greater.&lt;br/&gt;Change the target of target spell or ability with a single target.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/2601/bolt-bend?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/a/a/aa9e7450-d3ca-4289-ad5f-857e74acc0d5.jpg?1797250264" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Swarmyard [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/2588/swarmyard?utm_source=api</link>
+      <guid isPermaLink="false">4b508087-99da-4eb1-8b12-29162f2ec85d:sld</guid>
+      <pubDate>Tue, 15 Dec 2026 04:45:50 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/a/c/ac677309-846e-4bd8-8263-5d5bcf130083.jpg?1797251458" alt="Swarmyard" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Swarmyard&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Typ: Land&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;{T}: Add {C}.&lt;br/&gt;{T}: Regenerate target Insect, Rat, Spider, or Squirrel. (The next time it would be destroyed this turn, instead tap it, remove it from combat, and heal all damage on it.)&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/2588/swarmyard?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/a/c/ac677309-846e-4bd8-8263-5d5bcf130083.jpg?1797251458" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Praetor's Grasp [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/2606/praetors-grasp?utm_source=api</link>
+      <guid isPermaLink="false">6d56aeb1-0a50-46b6-abdb-cd6575a98dc3:sld</guid>
+      <pubDate>Tue, 15 Dec 2026 04:45:50 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/c/8/c89ac5e4-8b53-45f3-9b2d-9a3751e07e48.jpg?1797249891" alt="Praetor&amp;#x27;s Grasp" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Praetor&amp;#x27;s Grasp&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {1}{B}{B}&lt;/p&gt;
+&lt;p&gt;Typ: Sorcery&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;Search target opponent&amp;#x27;s library for a card and exile it face down. Then that player shuffles. You may play that card for as long as it remains exiled.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/2606/praetors-grasp?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/c/8/c89ac5e4-8b53-45f3-9b2d-9a3751e07e48.jpg?1797249891" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Red Elemental Blast [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/2604/red-elemental-blast?utm_source=api</link>
+      <guid isPermaLink="false">bb329a5c-b9f9-4973-a53f-090024146325:sld</guid>
+      <pubDate>Tue, 15 Dec 2026 04:45:50 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/c/a/caf0ac88-425b-4a3a-ab7e-13394345005a.jpg?1797250386" alt="Red Elemental Blast" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Red Elemental Blast&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {R}&lt;/p&gt;
+&lt;p&gt;Typ: Instant&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;Choose one —&lt;br/&gt;• Counter target blue spell.&lt;br/&gt;• Destroy target blue permanent.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/2604/red-elemental-blast?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/c/a/caf0ac88-425b-4a3a-ab7e-13394345005a.jpg?1797250386" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Necropotence [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/2609/necropotence?utm_source=api</link>
+      <guid isPermaLink="false">94a844d2-0574-45a7-b347-e0e329767c42:sld</guid>
+      <pubDate>Tue, 15 Dec 2026 04:45:50 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/d/5/d50d9897-b741-4ac9-ad87-1777ec194260.jpg?1797250102" alt="Necropotence" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Necropotence&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {B}{B}{B}&lt;/p&gt;
+&lt;p&gt;Typ: Enchantment&lt;/p&gt;
+&lt;p&gt;Seltenheit: Mythic&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;Skip your draw step.&lt;br/&gt;Whenever you discard a card, exile that card from your graveyard.&lt;br/&gt;Pay 1 life: Exile the top card of your library face down. Put that card into your hand at the beginning of your next end step.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/2609/necropotence?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/d/5/d50d9897-b741-4ac9-ad87-1777ec194260.jpg?1797250102" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Druid's Call [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/2583/druids-call?utm_source=api</link>
+      <guid isPermaLink="false">e71f4fe8-2ecd-450b-8c41-5e38d749f59d:sld</guid>
+      <pubDate>Tue, 15 Dec 2026 04:45:50 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/d/9/d9e74d56-a285-42d0-9c56-b136ad28a3bb.jpg?1797250850" alt="Druid&amp;#x27;s Call" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Druid&amp;#x27;s Call&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {1}{G}&lt;/p&gt;
+&lt;p&gt;Typ: Enchantment — Aura&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;Enchant creature&lt;br/&gt;Whenever enchanted creature is dealt damage, its controller creates that many 1/1 green Squirrel creature tokens.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/2583/druids-call?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/d/9/d9e74d56-a285-42d0-9c56-b136ad28a3bb.jpg?1797250850" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Court of Ambition [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/2607/court-of-ambition?utm_source=api</link>
+      <guid isPermaLink="false">652e71a9-e46f-41b3-8695-76b3606b1955:sld</guid>
+      <pubDate>Tue, 15 Dec 2026 04:45:50 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/d/c/dc4b4ac5-aad4-488e-b5e1-7ccc52a936c9.jpg?1797249946" alt="Court of Ambition" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Court of Ambition&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {2}{B}{B}&lt;/p&gt;
+&lt;p&gt;Typ: Enchantment&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;When this enchantment enters, you become the monarch.&lt;br/&gt;At the beginning of your upkeep, each opponent loses 3 life unless they discard a card. If you&amp;#x27;re the monarch, instead each opponent loses 6 life unless they discard two cards.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/2607/court-of-ambition?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/d/c/dc4b4ac5-aad4-488e-b5e1-7ccc52a936c9.jpg?1797249946" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Heroes of Bloomburrow [Happy Holidays]</title>
+      <link>https://scryfall.com/card/hho/26p/heroes-of-bloomburrow?utm_source=api</link>
+      <guid isPermaLink="false">2495a90b-ecfb-4217-ad08-31d6d15d1dcc:hho</guid>
+      <pubDate>Tue, 15 Dec 2026 04:45:50 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/9/5/9538bf7c-f6d9-4fb1-bc52-baac6983ab73.jpg?1797285448" alt="Heroes of Bloomburrow" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Heroes of Bloomburrow&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {W}{U}{B}{R}{G}&lt;/p&gt;
+&lt;p&gt;Typ: Legendary Creature — Mouse Otter Squirrel&lt;/p&gt;
+&lt;p&gt;Seltenheit: Mythic&lt;/p&gt;
+&lt;p&gt;Set: Happy Holidays&lt;/p&gt;
+&lt;p&gt;When Heroes of Bloomburrow enter, if they&amp;#x27;re not a token, create two tokens that are copies of them, except the tokens are 1/1 and aren&amp;#x27;t legendary.&lt;br/&gt;When Heroes of Bloomburrow enter, choose a keyword on an animal creature on the battlefield.&lt;br/&gt;Heroes of Bloomburrow and other animals you control have the chosen ability.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/hho/26p/heroes-of-bloomburrow?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/9/5/9538bf7c-f6d9-4fb1-bc52-baac6983ab73.jpg?1797285448" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Feldon's Candy Cane [Happy Holidays]</title>
+      <link>https://scryfall.com/card/hho/26/feldons-candy-cane?utm_source=api</link>
+      <guid isPermaLink="false">bee64534-049b-4867-a045-454ce084807a:hho</guid>
+      <pubDate>Tue, 15 Dec 2026 04:45:50 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/9/c/9c9285e2-628a-40e6-a765-e1a609a27146.jpg?1797264834" alt="Feldon&amp;#x27;s Candy Cane" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Feldon&amp;#x27;s Candy Cane&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {1}{R}{W}&lt;/p&gt;
+&lt;p&gt;Typ: Artifact&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Happy Holidays&lt;/p&gt;
+&lt;p&gt;Whenever one or more cards leave your graveyard, create a Food token. (You can use candy to represent Food tokens!)&lt;br/&gt;Whenever you sacrifice a Food by eating it, exile the top card of your library. You may play that card this turn. (You can eat it if it&amp;#x27;s candy!)&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/hho/26/feldons-candy-cane?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/9/c/9c9285e2-628a-40e6-a765-e1a609a27146.jpg?1797264834" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Southport Keep [2023 Heroes of the Realm]</title>
+      <link>https://scryfall.com/card/ph23/4/southport-keep?utm_source=api</link>
+      <guid isPermaLink="false">6a42660d-301a-4238-82a7-52acbb5ce100:ph23</guid>
+      <pubDate>Tue, 15 Dec 2026 04:45:50 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/7/5/75c31f4b-fae3-4c06-8cd4-c146870e81b1.jpg?1797284642" alt="Southport Keep" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Southport Keep&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Typ: Legendary Land&lt;/p&gt;
+&lt;p&gt;Seltenheit: Mythic&lt;/p&gt;
+&lt;p&gt;Set: 2023 Heroes of the Realm&lt;/p&gt;
+&lt;p&gt;{T}: Add {C}.&lt;br/&gt;Hybrid Work — {T}: Choose a hybrid symbol on a permanent you control. Add one mana of each of its colors.&lt;br/&gt;Mitzy&amp;#x27;s Might — {5}: Southport Keep becomes a 4/4 red Dragon creature with flying and vigilance until end of turn. It&amp;#x27;s still a land.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/ph23/4/southport-keep?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/7/5/75c31f4b-fae3-4c06-8cd4-c146870e81b1.jpg?1797284642" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Loxodon Warhammer [Secret Lair Drop]</title>
       <link>https://scryfall.com/card/sld/919/loxodon-warhammer?utm_source=api</link>
@@ -7034,275 +7302,6 @@
 &lt;p&gt;Equipped creature gets +2/+2 and has protection from white and from black.&lt;br/&gt;Whenever equipped creature deals combat damage to a player, you gain 3 life and you may return up to one target creature card from your graveyard to your hand.&lt;br/&gt;Equip {2}&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://scryfall.com/card/trc/502/sword-of-light-and-shadow?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://cards.scryfall.io/normal/front/e/4/e4dbd98c-5d78-4a15-995e-6baee2116f5d.jpg?1793197575" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Ruinous Ultimatum [Star Trek Commander]</title>
-      <link>https://scryfall.com/card/trc/479/ruinous-ultimatum?utm_source=api</link>
-      <guid isPermaLink="false">a6f38908-aa4f-4f99-a28e-85d11dab52e4:trc</guid>
-      <pubDate>Wed, 28 Oct 2026 21:56:07 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/e/5/e55c4edd-cd5f-4cc6-9fae-730a5fabd3a0.jpg?1793197540" alt="Ruinous Ultimatum" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Ruinous Ultimatum&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {R}{R}{W}{W}{W}{B}{B}&lt;/p&gt;
-&lt;p&gt;Typ: Sorcery&lt;/p&gt;
-&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
-&lt;p&gt;Set: Star Trek Commander&lt;/p&gt;
-&lt;p&gt;Destroy all nonland permanents your opponents control.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trc/479/ruinous-ultimatum?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/e/5/e55c4edd-cd5f-4cc6-9fae-730a5fabd3a0.jpg?1793197540" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Pest Control [Star Trek Commander]</title>
-      <link>https://scryfall.com/card/trc/477/pest-control?utm_source=api</link>
-      <guid isPermaLink="false">072db429-3838-42ba-89b6-e26cbce22af9:trc</guid>
-      <pubDate>Wed, 28 Oct 2026 21:56:07 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/e/7/e7a56859-1946-47bc-8316-07ab7d0554ec.jpg?1793197527" alt="Pest Control" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Pest Control&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {W}{B}&lt;/p&gt;
-&lt;p&gt;Typ: Sorcery&lt;/p&gt;
-&lt;p&gt;Seltenheit: Mythic&lt;/p&gt;
-&lt;p&gt;Set: Star Trek Commander&lt;/p&gt;
-&lt;p&gt;Destroy all nonland permanents with mana value 1 or less.&lt;br/&gt;Cycling {2} ({2}, Discard this card: Draw a card.)&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trc/477/pest-control?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/e/7/e7a56859-1946-47bc-8316-07ab7d0554ec.jpg?1793197527" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Herald's Horn [Star Trek Commander]</title>
-      <link>https://scryfall.com/card/trc/493/heralds-horn?utm_source=api</link>
-      <guid isPermaLink="false">c02c5547-b9c9-4b2d-9d12-e87bfba8f2d2:trc</guid>
-      <pubDate>Wed, 28 Oct 2026 21:56:07 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/e/8/e8fcf84c-0c2e-42c4-b860-622227e3cde3.jpg?1793197563" alt="Herald&amp;#x27;s Horn" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Herald&amp;#x27;s Horn&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {3}&lt;/p&gt;
-&lt;p&gt;Typ: Artifact&lt;/p&gt;
-&lt;p&gt;Seltenheit: Uncommon&lt;/p&gt;
-&lt;p&gt;Set: Star Trek Commander&lt;/p&gt;
-&lt;p&gt;As this artifact enters, choose a creature type.&lt;br/&gt;Creature spells you cast of the chosen type cost {1} less to cast.&lt;br/&gt;At the beginning of your upkeep, look at the top card of your library. If it&amp;#x27;s a creature card of the chosen type, you may reveal it and put it into your hand.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trc/493/heralds-horn?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/e/8/e8fcf84c-0c2e-42c4-b860-622227e3cde3.jpg?1793197563" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Sins of the Father [Star Trek Commander]</title>
-      <link>https://scryfall.com/card/trc/104/sins-of-the-father?utm_source=api</link>
-      <guid isPermaLink="false">bce974a2-d9ad-4ef5-bc2e-7aa2833a39f5:trc</guid>
-      <pubDate>Wed, 28 Oct 2026 21:56:07 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/e/b/ebd459db-bde4-4410-b0f4-4ef6bffd956b.jpg?1793197425" alt="Sins of the Father" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Sins of the Father&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {3}{B}{R}&lt;/p&gt;
-&lt;p&gt;Typ: Enchantment — Saga&lt;/p&gt;
-&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
-&lt;p&gt;Set: Star Trek Commander&lt;/p&gt;
-&lt;p&gt;(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)&lt;br/&gt;I — Each opponent sacrifices a nontoken creature of their choice.&lt;br/&gt;II — For each opponent, you create a 2/1 red Klingon Warrior creature token with haste.&lt;br/&gt;III — Exile target player&amp;#x27;s graveyard. Each opponent loses life equal to the number of creature cards exiled this way.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trc/104/sins-of-the-father?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/e/b/ebd459db-bde4-4410-b0f4-4ef6bffd956b.jpg?1793197425" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Combat Celebrant [Star Trek Commander]</title>
-      <link>https://scryfall.com/card/trc/451/combat-celebrant?utm_source=api</link>
-      <guid isPermaLink="false">5e15ff93-99a0-4000-918e-4bd2c257188d:trc</guid>
-      <pubDate>Wed, 28 Oct 2026 21:56:07 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/e/e/ee9d77bb-ed05-49d9-8ced-d956101d3c65.jpg?1793197493" alt="Combat Celebrant" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Combat Celebrant&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {2}{R}&lt;/p&gt;
-&lt;p&gt;Typ: Creature — Human Warrior&lt;/p&gt;
-&lt;p&gt;Seltenheit: Mythic&lt;/p&gt;
-&lt;p&gt;Set: Star Trek Commander&lt;/p&gt;
-&lt;p&gt;If this creature hasn&amp;#x27;t been exerted this turn, you may exert it as it attacks. When you do, untap all other creatures you control and after this phase, there is an additional combat phase. (An exerted creature won&amp;#x27;t untap during your next untap step.)&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trc/451/combat-celebrant?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/e/e/ee9d77bb-ed05-49d9-8ced-d956101d3c65.jpg?1793197493" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Smoldering Marsh [Star Trek Commander]</title>
-      <link>https://scryfall.com/card/trc/560/smoldering-marsh?utm_source=api</link>
-      <guid isPermaLink="false">390f1b56-264e-4336-83be-dc1fe79bfdcf:trc</guid>
-      <pubDate>Wed, 28 Oct 2026 21:56:07 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/e/f/efcacf88-b6f2-4acd-948e-04dad8ea472d.jpg?1793197613" alt="Smoldering Marsh" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Smoldering Marsh&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Typ: Land — Swamp Mountain&lt;/p&gt;
-&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
-&lt;p&gt;Set: Star Trek Commander&lt;/p&gt;
-&lt;p&gt;({T}: Add {B} or {R}.)&lt;br/&gt;This land enters tapped unless you control two or more basic lands.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trc/560/smoldering-marsh?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/e/f/efcacf88-b6f2-4acd-948e-04dad8ea472d.jpg?1793197613" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Gagh Slinger [Star Trek Commander]</title>
-      <link>https://scryfall.com/card/trc/66/gagh-slinger?utm_source=api</link>
-      <guid isPermaLink="false">b5697e53-eb2f-482b-8b4a-1dad165ac16f:trc</guid>
-      <pubDate>Wed, 28 Oct 2026 21:56:07 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/f/a/fadaa56c-5d59-4c4c-bece-9c407cedd05b.jpg?1793197011" alt="Gagh Slinger" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Gagh Slinger&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {2}{R}&lt;/p&gt;
-&lt;p&gt;Typ: Creature — Klingon Warrior&lt;/p&gt;
-&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
-&lt;p&gt;Set: Star Trek Commander&lt;/p&gt;
-&lt;p&gt;Klingon spells and Warrior spells you cast cost {1} less to cast.&lt;br/&gt;Whenever another Klingon or Warrior you control enters, this creature deals 1 damage to each opponent.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trc/66/gagh-slinger?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/f/a/fadaa56c-5d59-4c4c-bece-9c407cedd05b.jpg?1793197011" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Nyota Uhura, Communications [MagicFest 2026]</title>
-      <link>https://scryfall.com/card/pf26/19/nyota-uhura-communications?utm_source=api</link>
-      <guid isPermaLink="false">d89f34e4-8628-4faf-89e6-c9c16023ae8b:pf26</guid>
-      <pubDate>Wed, 28 Oct 2026 17:28:29 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/7/c/7c989529-2aec-4635-b4aa-667bd22ef1f1.jpg?1793186933" alt="Nyota Uhura, Communications" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Nyota Uhura, Communications&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {2}{U}&lt;/p&gt;
-&lt;p&gt;Typ: Legendary Creature — Human Officer&lt;/p&gt;
-&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
-&lt;p&gt;Set: MagicFest 2026&lt;/p&gt;
-&lt;p&gt;Hailing Frequencies — As Nyota Uhura enters, choose a number between 0 and 10.&lt;br/&gt;Open a Channel — Whenever an opponent casts a spell with mana value equal to the chosen number, you draw a card.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/pf26/19/nyota-uhura-communications?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/7/c/7c989529-2aec-4635-b4aa-667bd22ef1f1.jpg?1793186933" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>La Forge, Thoughtful as Ever [Star Trek Commander]</title>
-      <link>https://scryfall.com/card/trc/188/la-forge-thoughtful-as-ever?utm_source=api</link>
-      <guid isPermaLink="false">d5e2ca35-053e-4155-97e7-73f75ae87d52:trc</guid>
-      <pubDate>Wed, 28 Oct 2026 17:28:29 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/0/9/09ee57fa-c301-4278-9db6-8d6ebab7ce38.jpg?1793187674" alt="La Forge, Thoughtful as Ever" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;La Forge, Thoughtful as Ever&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {3}{U}&lt;/p&gt;
-&lt;p&gt;Typ: Legendary Creature — Human Artificer&lt;/p&gt;
-&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
-&lt;p&gt;Set: Star Trek Commander&lt;/p&gt;
-&lt;p&gt;{T}: For each permanent you control that you&amp;#x27;ve put a counter on this turn, create a 1/1 blue Faerie creature token with flying.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trc/188/la-forge-thoughtful-as-ever?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/0/9/09ee57fa-c301-4278-9db6-8d6ebab7ce38.jpg?1793187674" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Arcum Dagsson [Stardates]</title>
-      <link>https://scryfall.com/card/sds/7/arcum-dagsson?utm_source=api</link>
-      <guid isPermaLink="false">0fdfe986-0216-468b-aac8-bbcf588fd894:sds</guid>
-      <pubDate>Wed, 28 Oct 2026 17:28:29 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/1/5/158bbb41-a954-4bd2-8414-8bf1c275f7cf.jpg?1793187334" alt="Arcum Dagsson" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Arcum Dagsson&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {3}{U}&lt;/p&gt;
-&lt;p&gt;Typ: Legendary Creature — Human Artificer&lt;/p&gt;
-&lt;p&gt;Seltenheit: Mythic&lt;/p&gt;
-&lt;p&gt;Set: Stardates&lt;/p&gt;
-&lt;p&gt;{T}: Target artifact creature&amp;#x27;s controller sacrifices it. That player may search their library for a noncreature artifact card, put it onto the battlefield, then shuffle.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/sds/7/arcum-dagsson?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/1/5/158bbb41-a954-4bd2-8414-8bf1c275f7cf.jpg?1793187334" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Rishkar, Peema Renegade [Stardates]</title>
-      <link>https://scryfall.com/card/sds/14/rishkar-peema-renegade?utm_source=api</link>
-      <guid isPermaLink="false">761021ce-4559-464e-aa03-85c2fe78e267:sds</guid>
-      <pubDate>Wed, 28 Oct 2026 17:28:29 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/1/a/1a4903bb-3df8-4852-a655-62d0757421c7.jpg?1793187411" alt="Rishkar, Peema Renegade" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Rishkar, Peema Renegade&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {2}{G}&lt;/p&gt;
-&lt;p&gt;Typ: Legendary Creature — Elf Druid&lt;/p&gt;
-&lt;p&gt;Seltenheit: Mythic&lt;/p&gt;
-&lt;p&gt;Set: Stardates&lt;/p&gt;
-&lt;p&gt;When Rishkar enters, put a +1/+1 counter on each of up to two target creatures.&lt;br/&gt;Each creature you control with a counter on it has &amp;quot;{T}: Add {G}.&amp;quot;&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/sds/14/rishkar-peema-renegade?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/1/a/1a4903bb-3df8-4852-a655-62d0757421c7.jpg?1793187411" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Thada Adel, Acquisitor [Stardates]</title>
-      <link>https://scryfall.com/card/sds/5/thada-adel-acquisitor?utm_source=api</link>
-      <guid isPermaLink="false">a9a84fbb-0972-4a3d-bdae-a3b01219b35d:sds</guid>
-      <pubDate>Wed, 28 Oct 2026 17:28:29 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/1/d/1ddcb7a0-d5ab-44e3-8579-657c2b6c0222.jpg?1793187318" alt="Thada Adel, Acquisitor" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Thada Adel, Acquisitor&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {1}{U}{U}&lt;/p&gt;
-&lt;p&gt;Typ: Legendary Creature — Merfolk Rogue&lt;/p&gt;
-&lt;p&gt;Seltenheit: Mythic&lt;/p&gt;
-&lt;p&gt;Set: Stardates&lt;/p&gt;
-&lt;p&gt;Islandwalk (This creature can&amp;#x27;t be blocked as long as defending player controls an Island.)&lt;br/&gt;Whenever Thada Adel deals combat damage to a player, search that player&amp;#x27;s library for an artifact card and exile it. Then that player shuffles. Until end of turn, you may play that card.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/sds/5/thada-adel-acquisitor?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/1/d/1ddcb7a0-d5ab-44e3-8579-657c2b6c0222.jpg?1793187318" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Pattern Buffer Preservation [Star Trek]</title>
-      <link>https://scryfall.com/card/trk/123/pattern-buffer-preservation?utm_source=api</link>
-      <guid isPermaLink="false">690d0d8f-48b9-40a6-b881-6f17ac19bf3b:trk</guid>
-      <pubDate>Wed, 28 Oct 2026 17:28:29 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/2/3/23166580-9676-4025-916b-864568c2e59d.jpg?1793191145" alt="Pattern Buffer Preservation" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Pattern Buffer Preservation&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {1}{B}&lt;/p&gt;
-&lt;p&gt;Typ: Sorcery&lt;/p&gt;
-&lt;p&gt;Seltenheit: Common&lt;/p&gt;
-&lt;p&gt;Set: Star Trek&lt;/p&gt;
-&lt;p&gt;Look at the top two cards of your library. Put one of them into your hand and the other into your graveyard.&lt;br/&gt;Beam me up {1}{B} (You may cast this card from your graveyard for {1}{B} if you also return a creature you control to its owner&amp;#x27;s hand. Then exile this spell.)&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trk/123/pattern-buffer-preservation?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/2/3/23166580-9676-4025-916b-864568c2e59d.jpg?1793191145" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Sulu, Heroic Helmsman [Star Trek Commander]</title>
-      <link>https://scryfall.com/card/trc/185/sulu-heroic-helmsman?utm_source=api</link>
-      <guid isPermaLink="false">9565feaf-252d-43c2-a28e-4291c9ff5872:trc</guid>
-      <pubDate>Wed, 28 Oct 2026 17:28:29 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/2/5/250f9c29-560a-448f-92c9-4f2b6f1b2b50.jpg?1793187650" alt="Sulu, Heroic Helmsman" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Sulu, Heroic Helmsman&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {1}{W}&lt;/p&gt;
-&lt;p&gt;Typ: Legendary Creature — Human Pilot&lt;/p&gt;
-&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
-&lt;p&gt;Set: Star Trek Commander&lt;/p&gt;
-&lt;p&gt;Sulu stations Spacecraft and crews Vehicles as though his power were tripled.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trc/185/sulu-heroic-helmsman?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/2/5/250f9c29-560a-448f-92c9-4f2b6f1b2b50.jpg?1793187650" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Sarek, Federation Ambassador [Star Trek]</title>
-      <link>https://scryfall.com/card/trk/425/sarek-federation-ambassador?utm_source=api</link>
-      <guid isPermaLink="false">72c51539-5f15-4636-8cb8-b688cf53f431:trk</guid>
-      <pubDate>Wed, 28 Oct 2026 17:28:29 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/2/5/25e552e6-43e0-4a1f-b17f-a41569182e11.jpg?1793190946" alt="Sarek, Federation Ambassador" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Sarek, Federation Ambassador&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {1}{G}{W}{U}&lt;/p&gt;
-&lt;p&gt;Typ: Legendary Creature — Vulcan Advisor&lt;/p&gt;
-&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
-&lt;p&gt;Set: Star Trek&lt;/p&gt;
-&lt;p&gt;Federation — At the beginning of combat on your turn, draw a card for every five creature types among non-Borg creatures you control. If you draw three or more cards this way, put two +1/+1 counters on each creature you control.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trk/425/sarek-federation-ambassador?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/2/5/25e552e6-43e0-4a1f-b17f-a41569182e11.jpg?1793190946" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Hull Breach [Stardates]</title>
-      <link>https://scryfall.com/card/sds/18/hull-breach?utm_source=api</link>
-      <guid isPermaLink="false">2da232d8-580f-4116-b977-2c59cd21b5a4:sds</guid>
-      <pubDate>Wed, 28 Oct 2026 17:28:29 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/2/a/2a22afed-3256-4f19-8f0a-d28461ea7263.jpg?1793187436" alt="Hull Breach" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Hull Breach&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {R}{G}&lt;/p&gt;
-&lt;p&gt;Typ: Sorcery&lt;/p&gt;
-&lt;p&gt;Seltenheit: Mythic&lt;/p&gt;
-&lt;p&gt;Set: Stardates&lt;/p&gt;
-&lt;p&gt;Choose one —&lt;br/&gt;• Destroy target artifact.&lt;br/&gt;• Destroy target enchantment.&lt;br/&gt;• Destroy target artifact and target enchantment.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/sds/18/hull-breach?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/2/a/2a22afed-3256-4f19-8f0a-d28461ea7263.jpg?1793187436" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Loot, Exuberant Explorer [Stardates]</title>
-      <link>https://scryfall.com/card/sds/13/loot-exuberant-explorer?utm_source=api</link>
-      <guid isPermaLink="false">f6476884-f73f-465f-8e7f-ea312a5b306d:sds</guid>
-      <pubDate>Wed, 28 Oct 2026 17:28:29 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/2/c/2c0b7e4c-5895-4fcf-809d-9be5fb69ecff.jpg?1793187403" alt="Loot, Exuberant Explorer" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Loot, Exuberant Explorer&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {2}{G}&lt;/p&gt;
-&lt;p&gt;Typ: Legendary Creature — Beast Noble&lt;/p&gt;
-&lt;p&gt;Seltenheit: Mythic&lt;/p&gt;
-&lt;p&gt;Set: Stardates&lt;/p&gt;
-&lt;p&gt;You may play an additional land on each of your turns.&lt;br/&gt;{4}{G}{G}, {T}: Look at the top six cards of your library. You may reveal a creature card with mana value less than or equal to the number of lands you control from among them and put it onto the battlefield. Put the rest on the bottom in a random order.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/sds/13/loot-exuberant-explorer?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/2/c/2c0b7e4c-5895-4fcf-809d-9be5fb69ecff.jpg?1793187403" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Cloak and Phaser [Star Trek]</title>
-      <link>https://scryfall.com/card/trk/49/cloak-and-phaser?utm_source=api</link>
-      <guid isPermaLink="false">668a9b6b-731c-4127-9c88-1c6112ffd590:trk</guid>
-      <pubDate>Wed, 28 Oct 2026 17:28:29 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/2/d/2d9fb7e7-582d-41e7-be9e-98372505ea44.jpg?1793187986" alt="Cloak and Phaser" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Cloak and Phaser&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {8}{U}&lt;/p&gt;
-&lt;p&gt;Typ: Sorcery&lt;/p&gt;
-&lt;p&gt;Seltenheit: Uncommon&lt;/p&gt;
-&lt;p&gt;Set: Star Trek&lt;/p&gt;
-&lt;p&gt;Strange new worlds — This spell costs {X} less to cast, where X is the number of differently named lands you control.&lt;br/&gt;Create two 2/2 black Romulan creature tokens. Draw two cards, then discard a card.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trk/49/cloak-and-phaser?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/2/d/2d9fb7e7-582d-41e7-be9e-98372505ea44.jpg?1793187986" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
