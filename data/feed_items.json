@@ -1,5 +1,23 @@
 [
   {
+    "id": "0d94c1d6-1b61-4b3e-9b15-f7a35154c5ac",
+    "oracle_id": "180eda7c-fca2-403b-85cd-8ffebaf9f408",
+    "name": "Palace Jailer",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{2}{W}{W}",
+    "type_line": "Creature — Human Soldier",
+    "oracle_text": "When this creature enters, you become the monarch.\nWhen this creature enters, exile target creature an opponent controls until an opponent becomes the monarch.",
+    "rarity": "rare",
+    "released_at": "2026-10-12",
+    "discovered_at": "2026-12-20T14:12:16.515529+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/7142/palace-jailer?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/0/d/0d94c1d6-1b61-4b3e-9b15-f7a35154c5ac.jpg?1797736560",
+      "small": "https://cards.scryfall.io/small/front/0/d/0d94c1d6-1b61-4b3e-9b15-f7a35154c5ac.jpg?1797736560"
+    }
+  },
+  {
     "id": "0f9fef7d-7e55-4f94-a5e0-6707ab26835e",
     "oracle_id": "65e1558c-6b09-4ddc-b520-f19f4fb972af",
     "name": "Blue Elemental Blast",
@@ -9980,24 +9998,6 @@
     "image_uris": {
       "normal": "https://cards.scryfall.io/normal/front/c/b/cba7cf86-a9e7-4022-bb46-d9b0f136f3ca.jpg?1793197463",
       "small": "https://cards.scryfall.io/small/front/c/b/cba7cf86-a9e7-4022-bb46-d9b0f136f3ca.jpg?1793197463"
-    }
-  },
-  {
-    "id": "e4dbd98c-5d78-4a15-995e-6baee2116f5d",
-    "oracle_id": "01c8a554-45a6-46ca-b40a-af0fd4529e40",
-    "name": "Sword of Light and Shadow",
-    "set": "trc",
-    "set_name": "Star Trek Commander",
-    "mana_cost": "{3}",
-    "type_line": "Artifact — Equipment",
-    "oracle_text": "Equipped creature gets +2/+2 and has protection from white and from black.\nWhenever equipped creature deals combat damage to a player, you gain 3 life and you may return up to one target creature card from your graveyard to your hand.\nEquip {2}",
-    "rarity": "mythic",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T21:56:07.236960+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trc/502/sword-of-light-and-shadow?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/e/4/e4dbd98c-5d78-4a15-995e-6baee2116f5d.jpg?1793197575",
-      "small": "https://cards.scryfall.io/small/front/e/4/e4dbd98c-5d78-4a15-995e-6baee2116f5d.jpg?1793197575"
     }
   }
 ]

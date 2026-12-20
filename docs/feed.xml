@@ -5,9 +5,24 @@
     <link>https://scryfall.com</link>
     <description>Automatisch generierter RSS Feed für neu gespoilerte und veröffentlichte Magic: The Gathering Karten via Scryfall.</description>
     <language>de-DE</language>
-    <lastBuildDate>Tue, 15 Dec 2026 04:45:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 14:12:16 +0000</lastBuildDate>
     <ttl>120</ttl>
     <atom:link rel="self" type="application/rss+xml" href="https://wombart.github.io/mtg-spoiler-rss/feed.xml" />
+    <item>
+      <title>Palace Jailer [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/7142/palace-jailer?utm_source=api</link>
+      <guid isPermaLink="false">180eda7c-fca2-403b-85cd-8ffebaf9f408:sld</guid>
+      <pubDate>Sun, 20 Dec 2026 14:12:16 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/0/d/0d94c1d6-1b61-4b3e-9b15-f7a35154c5ac.jpg?1797736560" alt="Palace Jailer" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Palace Jailer&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {2}{W}{W}&lt;/p&gt;
+&lt;p&gt;Typ: Creature — Human Soldier&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;When this creature enters, you become the monarch.&lt;br/&gt;When this creature enters, exile target creature an opponent controls until an opponent becomes the monarch.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/7142/palace-jailer?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/0/d/0d94c1d6-1b61-4b3e-9b15-f7a35154c5ac.jpg?1797736560" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Blue Elemental Blast [Secret Lair Drop]</title>
       <link>https://scryfall.com/card/sld/2605/blue-elemental-blast?utm_source=api</link>
@@ -7287,21 +7302,6 @@
 &lt;p&gt;Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://scryfall.com/card/trc/425/path-to-exile?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://cards.scryfall.io/normal/front/c/b/cba7cf86-a9e7-4022-bb46-d9b0f136f3ca.jpg?1793197463" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Sword of Light and Shadow [Star Trek Commander]</title>
-      <link>https://scryfall.com/card/trc/502/sword-of-light-and-shadow?utm_source=api</link>
-      <guid isPermaLink="false">01c8a554-45a6-46ca-b40a-af0fd4529e40:trc</guid>
-      <pubDate>Wed, 28 Oct 2026 21:56:07 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/e/4/e4dbd98c-5d78-4a15-995e-6baee2116f5d.jpg?1793197575" alt="Sword of Light and Shadow" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Sword of Light and Shadow&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {3}&lt;/p&gt;
-&lt;p&gt;Typ: Artifact — Equipment&lt;/p&gt;
-&lt;p&gt;Seltenheit: Mythic&lt;/p&gt;
-&lt;p&gt;Set: Star Trek Commander&lt;/p&gt;
-&lt;p&gt;Equipped creature gets +2/+2 and has protection from white and from black.&lt;br/&gt;Whenever equipped creature deals combat damage to a player, you gain 3 life and you may return up to one target creature card from your graveyard to your hand.&lt;br/&gt;Equip {2}&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trc/502/sword-of-light-and-shadow?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/e/4/e4dbd98c-5d78-4a15-995e-6baee2116f5d.jpg?1793197575" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>
