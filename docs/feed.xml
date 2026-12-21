@@ -5,9 +5,24 @@
     <link>https://scryfall.com</link>
     <description>Automatisch generierter RSS Feed für neu gespoilerte und veröffentlichte Magic: The Gathering Karten via Scryfall.</description>
     <language>de-DE</language>
-    <lastBuildDate>Sun, 20 Dec 2026 14:12:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:42:44 +0000</lastBuildDate>
     <ttl>120</ttl>
     <atom:link rel="self" type="application/rss+xml" href="https://wombart.github.io/mtg-spoiler-rss/feed.xml" />
+    <item>
+      <title>Soul Warden [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/7146/soul-warden?utm_source=api</link>
+      <guid isPermaLink="false">f3fad295-1af2-4ecc-8546-b121ad6be27b:sld</guid>
+      <pubDate>Mon, 21 Dec 2026 14:42:44 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/d/6/d618f5d6-8133-4c3a-a558-04be1c3854b2.jpg?1797817604" alt="Soul Warden" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Soul Warden&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {W}&lt;/p&gt;
+&lt;p&gt;Typ: Creature — Human Cleric&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;Whenever another creature enters, you gain 1 life.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/7146/soul-warden?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/d/6/d618f5d6-8133-4c3a-a558-04be1c3854b2.jpg?1797817604" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Palace Jailer [Secret Lair Drop]</title>
       <link>https://scryfall.com/card/sld/7142/palace-jailer?utm_source=api</link>
@@ -7287,21 +7302,6 @@
 &lt;p&gt;Whenever another Klingon or Warrior you control dies, Curzon Dax deals 1 damage to each opponent.&lt;br/&gt;When Curzon Dax dies, you may put a creature card with mana value 3 or less from your hand onto the battlefield.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://scryfall.com/card/trc/92/curzon-dax-bound-by-blood?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://cards.scryfall.io/normal/front/c/b/cb369f4f-e20a-479d-8e35-8466b05375f7.jpg?1793197414" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Path to Exile [Star Trek Commander]</title>
-      <link>https://scryfall.com/card/trc/425/path-to-exile?utm_source=api</link>
-      <guid isPermaLink="false">d683d985-9888-4d21-8b5f-69e69ce4a03b:trc</guid>
-      <pubDate>Wed, 28 Oct 2026 21:56:07 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/c/b/cba7cf86-a9e7-4022-bb46-d9b0f136f3ca.jpg?1793197463" alt="Path to Exile" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Path to Exile&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {W}&lt;/p&gt;
-&lt;p&gt;Typ: Instant&lt;/p&gt;
-&lt;p&gt;Seltenheit: Uncommon&lt;/p&gt;
-&lt;p&gt;Set: Star Trek Commander&lt;/p&gt;
-&lt;p&gt;Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trc/425/path-to-exile?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/c/b/cba7cf86-a9e7-4022-bb46-d9b0f136f3ca.jpg?1793197463" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

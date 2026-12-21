@@ -1,5 +1,23 @@
 [
   {
+    "id": "d618f5d6-8133-4c3a-a558-04be1c3854b2",
+    "oracle_id": "f3fad295-1af2-4ecc-8546-b121ad6be27b",
+    "name": "Soul Warden",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{W}",
+    "type_line": "Creature — Human Cleric",
+    "oracle_text": "Whenever another creature enters, you gain 1 life.",
+    "rarity": "rare",
+    "released_at": "2026-10-12",
+    "discovered_at": "2026-12-21T14:42:44.768274+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/7146/soul-warden?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/d/6/d618f5d6-8133-4c3a-a558-04be1c3854b2.jpg?1797817604",
+      "small": "https://cards.scryfall.io/small/front/d/6/d618f5d6-8133-4c3a-a558-04be1c3854b2.jpg?1797817604"
+    }
+  },
+  {
     "id": "0d94c1d6-1b61-4b3e-9b15-f7a35154c5ac",
     "oracle_id": "180eda7c-fca2-403b-85cd-8ffebaf9f408",
     "name": "Palace Jailer",
@@ -9980,24 +9998,6 @@
     "image_uris": {
       "normal": "https://cards.scryfall.io/normal/front/c/b/cb369f4f-e20a-479d-8e35-8466b05375f7.jpg?1793197414",
       "small": "https://cards.scryfall.io/small/front/c/b/cb369f4f-e20a-479d-8e35-8466b05375f7.jpg?1793197414"
-    }
-  },
-  {
-    "id": "cba7cf86-a9e7-4022-bb46-d9b0f136f3ca",
-    "oracle_id": "d683d985-9888-4d21-8b5f-69e69ce4a03b",
-    "name": "Path to Exile",
-    "set": "trc",
-    "set_name": "Star Trek Commander",
-    "mana_cost": "{W}",
-    "type_line": "Instant",
-    "oracle_text": "Exile target creature. Its controller may search their library for a basic land card, put that card onto the battlefield tapped, then shuffle.",
-    "rarity": "uncommon",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T21:56:07.236960+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trc/425/path-to-exile?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/c/b/cba7cf86-a9e7-4022-bb46-d9b0f136f3ca.jpg?1793197463",
-      "small": "https://cards.scryfall.io/small/front/c/b/cba7cf86-a9e7-4022-bb46-d9b0f136f3ca.jpg?1793197463"
     }
   }
 ]
