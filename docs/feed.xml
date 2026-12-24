@@ -5,9 +5,39 @@
     <link>https://scryfall.com</link>
     <description>Automatisch generierter RSS Feed für neu gespoilerte und veröffentlichte Magic: The Gathering Karten via Scryfall.</description>
     <language>de-DE</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:42:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 08:32:38 +0000</lastBuildDate>
     <ttl>120</ttl>
     <atom:link rel="self" type="application/rss+xml" href="https://wombart.github.io/mtg-spoiler-rss/feed.xml" />
+    <item>
+      <title>Solemn Simulacrum [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/7200/solemn-simulacrum?utm_source=api</link>
+      <guid isPermaLink="false">00c0543c-2a1f-4425-8283-4062d74a1637:sld</guid>
+      <pubDate>Thu, 24 Dec 2026 08:32:38 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/3/8/38bb6be0-07ab-4aa8-8401-626dcfa580a6.jpg?1798079932" alt="Solemn Simulacrum" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Solemn Simulacrum&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {4}&lt;/p&gt;
+&lt;p&gt;Typ: Artifact Creature — Golem&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;When this creature enters, you may search your library for a basic land card, put that card onto the battlefield tapped, then shuffle.&lt;br/&gt;When this creature dies, you may draw a card.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/7200/solemn-simulacrum?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/3/8/38bb6be0-07ab-4aa8-8401-626dcfa580a6.jpg?1798079932" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Thalia's Lieutenant [Secret Lair Drop]</title>
+      <link>https://scryfall.com/card/sld/7150/thalias-lieutenant?utm_source=api</link>
+      <guid isPermaLink="false">91508175-fa1d-4c51-99d4-036a2de6abb0:sld</guid>
+      <pubDate>Thu, 24 Dec 2026 08:32:38 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/4/d/4d3e80f8-db8a-40ee-ba12-37a386e74869.jpg?1798080100" alt="Thalia&amp;#x27;s Lieutenant" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Thalia&amp;#x27;s Lieutenant&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {1}{W}&lt;/p&gt;
+&lt;p&gt;Typ: Creature — Human Soldier&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Secret Lair Drop&lt;/p&gt;
+&lt;p&gt;When this creature enters, put a +1/+1 counter on each other Human you control.&lt;br/&gt;Whenever another Human you control enters, put a +1/+1 counter on this creature.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/sld/7150/thalias-lieutenant?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/4/d/4d3e80f8-db8a-40ee-ba12-37a386e74869.jpg?1798080100" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Soul Warden [Secret Lair Drop]</title>
       <link>https://scryfall.com/card/sld/7146/soul-warden?utm_source=api</link>
@@ -7272,36 +7302,6 @@
 &lt;p&gt;Menace&lt;br/&gt;Whenever this creature attacks, add one mana of any color. Until end of turn, you don&amp;#x27;t lose this mana as steps and phases end.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://scryfall.com/card/trc/74/qonos-quartermaster?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://cards.scryfall.io/normal/front/b/a/ba1b5338-f73c-4f59-88bc-4f1ea6331171.jpg?1793197391" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>K't'inga-Class Battle Cruiser [Star Trek Commander]</title>
-      <link>https://scryfall.com/card/trc/115/ktinga-class-battle-cruiser?utm_source=api</link>
-      <guid isPermaLink="false">8ea8ee52-30e1-415c-af52-66b209f05f0a:trc</guid>
-      <pubDate>Wed, 28 Oct 2026 21:56:07 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/c/7/c7a6064b-a29a-4cf1-a8b7-a0d56b8a737c.jpg?1793197438" alt="K&amp;#x27;t&amp;#x27;inga-Class Battle Cruiser" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;K&amp;#x27;t&amp;#x27;inga-Class Battle Cruiser&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {3}&lt;/p&gt;
-&lt;p&gt;Typ: Artifact — Spacecraft&lt;/p&gt;
-&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
-&lt;p&gt;Set: Star Trek Commander&lt;/p&gt;
-&lt;p&gt;Whenever this Spacecraft enters or attacks, one or two target Klingons and/or Warriors you control gain flying until end of turn.&lt;br/&gt;Station (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It&amp;#x27;s an artifact creature at 4+.)&lt;br/&gt;4+ | Flying&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trc/115/ktinga-class-battle-cruiser?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/c/7/c7a6064b-a29a-4cf1-a8b7-a0d56b8a737c.jpg?1793197438" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Curzon Dax, Bound by Blood [Star Trek Commander]</title>
-      <link>https://scryfall.com/card/trc/92/curzon-dax-bound-by-blood?utm_source=api</link>
-      <guid isPermaLink="false">035bee4c-6f79-4123-9b6c-feba190052e8:trc</guid>
-      <pubDate>Wed, 28 Oct 2026 21:56:07 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/c/b/cb369f4f-e20a-479d-8e35-8466b05375f7.jpg?1793197414" alt="Curzon Dax, Bound by Blood" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Curzon Dax, Bound by Blood&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {2}{R}{W}&lt;/p&gt;
-&lt;p&gt;Typ: Legendary Creature — Trill Warrior&lt;/p&gt;
-&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
-&lt;p&gt;Set: Star Trek Commander&lt;/p&gt;
-&lt;p&gt;Whenever another Klingon or Warrior you control dies, Curzon Dax deals 1 damage to each opponent.&lt;br/&gt;When Curzon Dax dies, you may put a creature card with mana value 3 or less from your hand onto the battlefield.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trc/92/curzon-dax-bound-by-blood?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/c/b/cb369f4f-e20a-479d-8e35-8466b05375f7.jpg?1793197414" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

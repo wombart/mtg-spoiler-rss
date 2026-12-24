@@ -1,5 +1,41 @@
 [
   {
+    "id": "38bb6be0-07ab-4aa8-8401-626dcfa580a6",
+    "oracle_id": "00c0543c-2a1f-4425-8283-4062d74a1637",
+    "name": "Solemn Simulacrum",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{4}",
+    "type_line": "Artifact Creature — Golem",
+    "oracle_text": "When this creature enters, you may search your library for a basic land card, put that card onto the battlefield tapped, then shuffle.\nWhen this creature dies, you may draw a card.",
+    "rarity": "rare",
+    "released_at": "2026-10-12",
+    "discovered_at": "2026-12-24T08:32:38.651595+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/7200/solemn-simulacrum?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/3/8/38bb6be0-07ab-4aa8-8401-626dcfa580a6.jpg?1798079932",
+      "small": "https://cards.scryfall.io/small/front/3/8/38bb6be0-07ab-4aa8-8401-626dcfa580a6.jpg?1798079932"
+    }
+  },
+  {
+    "id": "4d3e80f8-db8a-40ee-ba12-37a386e74869",
+    "oracle_id": "91508175-fa1d-4c51-99d4-036a2de6abb0",
+    "name": "Thalia's Lieutenant",
+    "set": "sld",
+    "set_name": "Secret Lair Drop",
+    "mana_cost": "{1}{W}",
+    "type_line": "Creature — Human Soldier",
+    "oracle_text": "When this creature enters, put a +1/+1 counter on each other Human you control.\nWhenever another Human you control enters, put a +1/+1 counter on this creature.",
+    "rarity": "rare",
+    "released_at": "2026-10-12",
+    "discovered_at": "2026-12-24T08:32:38.651595+00:00",
+    "scryfall_uri": "https://scryfall.com/card/sld/7150/thalias-lieutenant?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/4/d/4d3e80f8-db8a-40ee-ba12-37a386e74869.jpg?1798080100",
+      "small": "https://cards.scryfall.io/small/front/4/d/4d3e80f8-db8a-40ee-ba12-37a386e74869.jpg?1798080100"
+    }
+  },
+  {
     "id": "d618f5d6-8133-4c3a-a558-04be1c3854b2",
     "oracle_id": "f3fad295-1af2-4ecc-8546-b121ad6be27b",
     "name": "Soul Warden",
@@ -9962,42 +9998,6 @@
     "image_uris": {
       "normal": "https://cards.scryfall.io/normal/front/b/a/ba1b5338-f73c-4f59-88bc-4f1ea6331171.jpg?1793197391",
       "small": "https://cards.scryfall.io/small/front/b/a/ba1b5338-f73c-4f59-88bc-4f1ea6331171.jpg?1793197391"
-    }
-  },
-  {
-    "id": "c7a6064b-a29a-4cf1-a8b7-a0d56b8a737c",
-    "oracle_id": "8ea8ee52-30e1-415c-af52-66b209f05f0a",
-    "name": "K't'inga-Class Battle Cruiser",
-    "set": "trc",
-    "set_name": "Star Trek Commander",
-    "mana_cost": "{3}",
-    "type_line": "Artifact — Spacecraft",
-    "oracle_text": "Whenever this Spacecraft enters or attacks, one or two target Klingons and/or Warriors you control gain flying until end of turn.\nStation (Tap another creature you control: Put charge counters equal to its power on this Spacecraft. Station only as a sorcery. It's an artifact creature at 4+.)\n4+ | Flying",
-    "rarity": "rare",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T21:56:07.236960+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trc/115/ktinga-class-battle-cruiser?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/c/7/c7a6064b-a29a-4cf1-a8b7-a0d56b8a737c.jpg?1793197438",
-      "small": "https://cards.scryfall.io/small/front/c/7/c7a6064b-a29a-4cf1-a8b7-a0d56b8a737c.jpg?1793197438"
-    }
-  },
-  {
-    "id": "cb369f4f-e20a-479d-8e35-8466b05375f7",
-    "oracle_id": "035bee4c-6f79-4123-9b6c-feba190052e8",
-    "name": "Curzon Dax, Bound by Blood",
-    "set": "trc",
-    "set_name": "Star Trek Commander",
-    "mana_cost": "{2}{R}{W}",
-    "type_line": "Legendary Creature — Trill Warrior",
-    "oracle_text": "Whenever another Klingon or Warrior you control dies, Curzon Dax deals 1 damage to each opponent.\nWhen Curzon Dax dies, you may put a creature card with mana value 3 or less from your hand onto the battlefield.",
-    "rarity": "rare",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T21:56:07.236960+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trc/92/curzon-dax-bound-by-blood?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/c/b/cb369f4f-e20a-479d-8e35-8466b05375f7.jpg?1793197414",
-      "small": "https://cards.scryfall.io/small/front/c/b/cb369f4f-e20a-479d-8e35-8466b05375f7.jpg?1793197414"
     }
   }
 ]
