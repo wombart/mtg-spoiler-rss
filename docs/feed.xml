@@ -5,9 +5,39 @@
     <link>https://scryfall.com</link>
     <description>Automatisch generierter RSS Feed für neu gespoilerte und veröffentlichte Magic: The Gathering Karten via Scryfall.</description>
     <language>de-DE</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:32:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:07:36 +0000</lastBuildDate>
     <ttl>120</ttl>
     <atom:link rel="self" type="application/rss+xml" href="https://wombart.github.io/mtg-spoiler-rss/feed.xml" />
+    <item>
+      <title>Consult the Star Charts [Planeswalker Championship Promos]</title>
+      <link>https://scryfall.com/card/pwcs/2027-2/ja/%E6%98%9F%E9%96%93%E8%88%AA%E8%B7%AF%E3%81%AE%E5%8A%A9%E8%A8%80-(consult-the-star-charts)?utm_source=api</link>
+      <guid isPermaLink="false">e921839f-9d91-41a9-bc89-016af3c757aa:pwcs</guid>
+      <pubDate>Thu, 24 Dec 2026 17:07:36 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/7/c/7cebb97f-f1fa-4244-98e7-95f469e81b8b.jpg?1798102310" alt="Consult the Star Charts" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Consult the Star Charts&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {1}{U}&lt;/p&gt;
+&lt;p&gt;Typ: Instant&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Planeswalker Championship Promos&lt;/p&gt;
+&lt;p&gt;Kicker {1}{U} (You may pay an additional {1}{U} as you cast this spell.)&lt;br/&gt;Look at the top X cards of your library, where X is the number of lands you control. Put one of those cards into your hand. If this spell was kicked, put two of those cards into your hand instead. Put the rest on the bottom of your library in a random order.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/pwcs/2027-2/ja/%E6%98%9F%E9%96%93%E8%88%AA%E8%B7%AF%E3%81%AE%E5%8A%A9%E8%A8%80-(consult-the-star-charts)?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/7/c/7cebb97f-f1fa-4244-98e7-95f469e81b8b.jpg?1798102310" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Seam Rip [Planeswalker Championship Promos]</title>
+      <link>https://scryfall.com/card/pwcs/2027-1/ja/%E7%B8%AB%E3%81%84%E7%9B%AE%E7%A0%B4%E3%82%8A-(seam-rip)?utm_source=api</link>
+      <guid isPermaLink="false">dfd5939e-a71a-4e16-9b93-752162be4ccd:pwcs</guid>
+      <pubDate>Thu, 24 Dec 2026 17:07:36 +0000</pubDate>
+      <description>&lt;img src="https://cards.scryfall.io/normal/front/9/6/96b55899-599e-4ca3-be93-ebb2c0bbcdf5.jpg?1798102329" alt="Seam Rip" style="max-width:300px"/&gt;
+&lt;p&gt;&lt;strong&gt;Seam Rip&lt;/strong&gt;&lt;/p&gt;
+&lt;p&gt;Manakosten: {W}&lt;/p&gt;
+&lt;p&gt;Typ: Enchantment&lt;/p&gt;
+&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
+&lt;p&gt;Set: Planeswalker Championship Promos&lt;/p&gt;
+&lt;p&gt;When this enchantment enters, exile target nonland permanent an opponent controls with mana value 2 or less until this enchantment leaves the battlefield.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://scryfall.com/card/pwcs/2027-1/ja/%E7%B8%AB%E3%81%84%E7%9B%AE%E7%A0%B4%E3%82%8A-(seam-rip)?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
+      <enclosure url="https://cards.scryfall.io/normal/front/9/6/96b55899-599e-4ca3-be93-ebb2c0bbcdf5.jpg?1798102329" type="image/jpeg" length="0" />
+    </item>
     <item>
       <title>Solemn Simulacrum [Secret Lair Drop]</title>
       <link>https://scryfall.com/card/sld/7200/solemn-simulacrum?utm_source=api</link>
@@ -7272,36 +7302,6 @@
 &lt;p&gt;When Kang enters, choose target creature an opponent controls. Kang and that creature are goaded for as long as you control Kang. (They attack each combat if able and attack a player other than you if able.)&lt;br/&gt;Whenever one or more goaded creatures attack, put a +1/+1 counter on target creature you control.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://scryfall.com/card/trc/71/kang-suspicious-captain?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
       <enclosure url="https://cards.scryfall.io/normal/front/b/1/b1a411f8-f6c2-4a46-861b-a616a9edfb92.jpg?1793197380" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Shared Animosity [Star Trek Commander]</title>
-      <link>https://scryfall.com/card/trc/454/shared-animosity?utm_source=api</link>
-      <guid isPermaLink="false">a27445db-33f2-4571-98b5-83206b797484:trc</guid>
-      <pubDate>Wed, 28 Oct 2026 21:56:07 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/b/7/b70a4e73-fab1-4ad5-89e9-738f6aaf6a24.jpg?1793197514" alt="Shared Animosity" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Shared Animosity&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {2}{R}&lt;/p&gt;
-&lt;p&gt;Typ: Enchantment&lt;/p&gt;
-&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
-&lt;p&gt;Set: Star Trek Commander&lt;/p&gt;
-&lt;p&gt;Whenever a creature you control attacks, it gets +1/+0 until end of turn for each other attacking creature that shares a creature type with it.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trc/454/shared-animosity?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/b/7/b70a4e73-fab1-4ad5-89e9-738f6aaf6a24.jpg?1793197514" type="image/jpeg" length="0" />
-    </item>
-    <item>
-      <title>Qo'noS Quartermaster [Star Trek Commander]</title>
-      <link>https://scryfall.com/card/trc/74/qonos-quartermaster?utm_source=api</link>
-      <guid isPermaLink="false">b7115ed6-526c-491d-828f-f60b18437361:trc</guid>
-      <pubDate>Wed, 28 Oct 2026 21:56:07 +0000</pubDate>
-      <description>&lt;img src="https://cards.scryfall.io/normal/front/b/a/ba1b5338-f73c-4f59-88bc-4f1ea6331171.jpg?1793197391" alt="Qo&amp;#x27;noS Quartermaster" style="max-width:300px"/&gt;
-&lt;p&gt;&lt;strong&gt;Qo&amp;#x27;noS Quartermaster&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;Manakosten: {1}{R}&lt;/p&gt;
-&lt;p&gt;Typ: Creature — Klingon Warrior&lt;/p&gt;
-&lt;p&gt;Seltenheit: Rare&lt;/p&gt;
-&lt;p&gt;Set: Star Trek Commander&lt;/p&gt;
-&lt;p&gt;Menace&lt;br/&gt;Whenever this creature attacks, add one mana of any color. Until end of turn, you don&amp;#x27;t lose this mana as steps and phases end.&lt;/p&gt;
-&lt;p&gt;&lt;a href="https://scryfall.com/card/trc/74/qonos-quartermaster?utm_source=api"&gt;Auf Scryfall ansehen&lt;/a&gt;&lt;/p&gt;</description>
-      <enclosure url="https://cards.scryfall.io/normal/front/b/a/ba1b5338-f73c-4f59-88bc-4f1ea6331171.jpg?1793197391" type="image/jpeg" length="0" />
     </item>
   </channel>
 </rss>

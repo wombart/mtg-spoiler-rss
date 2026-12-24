@@ -1,5 +1,41 @@
 [
   {
+    "id": "7cebb97f-f1fa-4244-98e7-95f469e81b8b",
+    "oracle_id": "e921839f-9d91-41a9-bc89-016af3c757aa",
+    "name": "Consult the Star Charts",
+    "set": "pwcs",
+    "set_name": "Planeswalker Championship Promos",
+    "mana_cost": "{1}{U}",
+    "type_line": "Instant",
+    "oracle_text": "Kicker {1}{U} (You may pay an additional {1}{U} as you cast this spell.)\nLook at the top X cards of your library, where X is the number of lands you control. Put one of those cards into your hand. If this spell was kicked, put two of those cards into your hand instead. Put the rest on the bottom of your library in a random order.",
+    "rarity": "rare",
+    "released_at": "2027-01-01",
+    "discovered_at": "2026-12-24T17:07:36.307030+00:00",
+    "scryfall_uri": "https://scryfall.com/card/pwcs/2027-2/ja/%E6%98%9F%E9%96%93%E8%88%AA%E8%B7%AF%E3%81%AE%E5%8A%A9%E8%A8%80-(consult-the-star-charts)?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/7/c/7cebb97f-f1fa-4244-98e7-95f469e81b8b.jpg?1798102310",
+      "small": "https://cards.scryfall.io/small/front/7/c/7cebb97f-f1fa-4244-98e7-95f469e81b8b.jpg?1798102310"
+    }
+  },
+  {
+    "id": "96b55899-599e-4ca3-be93-ebb2c0bbcdf5",
+    "oracle_id": "dfd5939e-a71a-4e16-9b93-752162be4ccd",
+    "name": "Seam Rip",
+    "set": "pwcs",
+    "set_name": "Planeswalker Championship Promos",
+    "mana_cost": "{W}",
+    "type_line": "Enchantment",
+    "oracle_text": "When this enchantment enters, exile target nonland permanent an opponent controls with mana value 2 or less until this enchantment leaves the battlefield.",
+    "rarity": "rare",
+    "released_at": "2027-01-01",
+    "discovered_at": "2026-12-24T17:07:36.307030+00:00",
+    "scryfall_uri": "https://scryfall.com/card/pwcs/2027-1/ja/%E7%B8%AB%E3%81%84%E7%9B%AE%E7%A0%B4%E3%82%8A-(seam-rip)?utm_source=api",
+    "image_uris": {
+      "normal": "https://cards.scryfall.io/normal/front/9/6/96b55899-599e-4ca3-be93-ebb2c0bbcdf5.jpg?1798102329",
+      "small": "https://cards.scryfall.io/small/front/9/6/96b55899-599e-4ca3-be93-ebb2c0bbcdf5.jpg?1798102329"
+    }
+  },
+  {
     "id": "38bb6be0-07ab-4aa8-8401-626dcfa580a6",
     "oracle_id": "00c0543c-2a1f-4425-8283-4062d74a1637",
     "name": "Solemn Simulacrum",
@@ -9962,42 +9998,6 @@
     "image_uris": {
       "normal": "https://cards.scryfall.io/normal/front/b/1/b1a411f8-f6c2-4a46-861b-a616a9edfb92.jpg?1793197380",
       "small": "https://cards.scryfall.io/small/front/b/1/b1a411f8-f6c2-4a46-861b-a616a9edfb92.jpg?1793197380"
-    }
-  },
-  {
-    "id": "b70a4e73-fab1-4ad5-89e9-738f6aaf6a24",
-    "oracle_id": "a27445db-33f2-4571-98b5-83206b797484",
-    "name": "Shared Animosity",
-    "set": "trc",
-    "set_name": "Star Trek Commander",
-    "mana_cost": "{2}{R}",
-    "type_line": "Enchantment",
-    "oracle_text": "Whenever a creature you control attacks, it gets +1/+0 until end of turn for each other attacking creature that shares a creature type with it.",
-    "rarity": "rare",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T21:56:07.236960+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trc/454/shared-animosity?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/b/7/b70a4e73-fab1-4ad5-89e9-738f6aaf6a24.jpg?1793197514",
-      "small": "https://cards.scryfall.io/small/front/b/7/b70a4e73-fab1-4ad5-89e9-738f6aaf6a24.jpg?1793197514"
-    }
-  },
-  {
-    "id": "ba1b5338-f73c-4f59-88bc-4f1ea6331171",
-    "oracle_id": "b7115ed6-526c-491d-828f-f60b18437361",
-    "name": "Qo'noS Quartermaster",
-    "set": "trc",
-    "set_name": "Star Trek Commander",
-    "mana_cost": "{1}{R}",
-    "type_line": "Creature — Klingon Warrior",
-    "oracle_text": "Menace\nWhenever this creature attacks, add one mana of any color. Until end of turn, you don't lose this mana as steps and phases end.",
-    "rarity": "rare",
-    "released_at": "2026-11-13",
-    "discovered_at": "2026-10-28T21:56:07.236960+00:00",
-    "scryfall_uri": "https://scryfall.com/card/trc/74/qonos-quartermaster?utm_source=api",
-    "image_uris": {
-      "normal": "https://cards.scryfall.io/normal/front/b/a/ba1b5338-f73c-4f59-88bc-4f1ea6331171.jpg?1793197391",
-      "small": "https://cards.scryfall.io/small/front/b/a/ba1b5338-f73c-4f59-88bc-4f1ea6331171.jpg?1793197391"
     }
   }
 ]
